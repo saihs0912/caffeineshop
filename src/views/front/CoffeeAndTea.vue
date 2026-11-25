@@ -8,6 +8,13 @@
         <div class="container">
           <div class="row">
             <div class="col-lg-12 col-md-12 col-sm-6 col-12 text-center pb-2">
+              <label for="" class="switch-box">
+                <input type="checkbox" role="switch" aria-label="咖啡跟茶介紹切換" />
+                <span class="switch-box-track">
+                  <span>咖啡</span>
+                  <span>茶</span>
+                </span>
+              </label>
               <button
                 class="btn btn-outline-brown fs-4 rounded-pill"
                 type="button"
@@ -299,5 +306,59 @@ export default {
 }
 .floatImg {
   max-width: 300px;
+}
+.switch-box {
+  display: inline-block;
+  cursor: pointer;
+}
+.switch-box input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.switch-box-track {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 300px;
+  padding: 4px;
+  border-radius: 999px;
+  background: #e5e5e5;
+  font-size: 20px;
+  font-weight: 700;
+}
+.switch-box-track::before {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: calc(50% - 4px);
+  height: calc(100% - 8px);
+  border-radius: 999px;
+  background: #111;
+  transition: transform 0.25s;
+} /*https://ryx.jp/blog/css-toggle-switch */
+.switch-box-track span {
+  position: relative;
+  padding: 8px 0;
+  text-align: center;
+  transition: color 0.25s;
+}
+.switch-box-track span:first-child {
+  color: #fff;
+}
+.switch-box input:checked + .switch-box-track::before {
+  transform: translateX(100%);
+}
+.switch-box input:checked + .switch-box-track span:first-child {
+  color: #111;
+}
+.switch-box input:checked + .switch-box-track span:last-child {
+  color: #fff;
+}
+.switch-box input:focus-visible + .switch-box-track {
+  outline: 2px solid #008060;
+  outline-offset: 2px;
 }
 </style>
