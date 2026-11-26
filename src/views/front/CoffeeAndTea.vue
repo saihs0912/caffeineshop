@@ -8,8 +8,13 @@
         <div class="container">
           <div class="row">
             <div class="col-lg-12 col-md-12 col-sm-6 col-12 text-center pb-2">
-              <label for="" class="switch-box">
-                <input type="checkbox" role="switch" aria-label="咖啡跟茶介紹切換" />
+              <label class="switch-box">
+                <input
+                  type="checkbox"
+                  role="switch"
+                  aria-label="咖啡跟茶介紹切換"
+                  :checked="coffee"
+                />
                 <span class="switch-box-track">
                   <span>咖啡</span>
                   <span>茶</span>
@@ -338,7 +343,7 @@ export default {
   border-radius: 999px;
   background: #111;
   transition: transform 0.25s;
-} /*https://ryx.jp/blog/css-toggle-switch */
+}
 .switch-box-track span {
   position: relative;
   padding: 8px 0;
