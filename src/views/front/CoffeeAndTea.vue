@@ -7,37 +7,20 @@
       <div class="col-12">
         <div class="container">
           <div class="row">
-            <div class="col-lg-12 col-md-12 col-sm-6 col-12 text-center pb-2">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-12 text-center pb-2">
               <label class="switch-box">
                 <input
+                  @click="coffee = !coffee"
                   type="checkbox"
                   role="switch"
                   aria-label="咖啡跟茶介紹切換"
-                  :checked="coffee"
+                  :checked="!coffee"
                 />
                 <span class="switch-box-track">
-                  <span>咖啡</span>
-                  <span>茶</span>
+                  <span><i class="btn-icons btn-icons-coffee-bean"></i><br />咖啡</span>
+                  <span><i class="btn-icons btn-icons-tea-leaf"></i><br />茶</span>
                 </span>
               </label>
-              <button
-                class="btn btn-outline-brown fs-4 rounded-pill"
-                type="button"
-                style="width: 200px"
-                @click="coffee = true"
-                :class="{ clicked: coffee }"
-              >
-                咖啡
-              </button>
-              <button
-                class="btn btn-outline-tea-green fs-4 rounded-pill"
-                type="button"
-                style="width: 200px"
-                @click="coffee = false"
-                :class="{ clicked: !coffee }"
-              >
-                茶
-              </button>
             </div>
             <div class="col-12 pt-5 pb-2">
               <div class="container">
@@ -341,7 +324,7 @@ export default {
   width: calc(50% - 4px);
   height: calc(100% - 8px);
   border-radius: 999px;
-  background: #111;
+  background: #fff;
   transition: transform 0.25s;
 }
 .switch-box-track span {
@@ -351,7 +334,7 @@ export default {
   transition: color 0.25s;
 }
 .switch-box-track span:first-child {
-  color: #fff;
+  color: #111;
 }
 .switch-box input:checked + .switch-box-track::before {
   transform: translateX(100%);
@@ -360,10 +343,37 @@ export default {
   color: #111;
 }
 .switch-box input:checked + .switch-box-track span:last-child {
-  color: #fff;
+  color: #111;
 }
 .switch-box input:focus-visible + .switch-box-track {
   outline: 2px solid #008060;
   outline-offset: 2px;
+}
+.btn-icons {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+}
+.btn-icons-tea-leaf {
+  mask-image: url(../../assets/img/tea-leaf.png);
+  background-color: #6b8e23;
+  mask-size: contain;
+}
+.btn-icons-coffee-bean {
+  mask-image: url(../../assets/img/coffee.png);
+  background-color: #3e2723;
+  mask-size: contain;
+}
+@media (max-width: 575px) {
+  .switch-box-track {
+    width: 200px;
+  }
+  .switch-box-track {
+    font-size: 18px;
+  }
+  .btn-icons {
+    width: 26px;
+    height: 26px;
+  }
 }
 </style>
