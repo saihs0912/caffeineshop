@@ -17,8 +17,8 @@
                   :checked="!coffee"
                 />
                 <span class="switch-box-track">
-                  <span><i class="btn-icons btn-icons-coffee-bean"></i><br />咖啡</span>
-                  <span><i class="btn-icons btn-icons-tea-leaf"></i><br />茶</span>
+                  <span><i class="btn-icons btn-icons-coffee-bean"></i> 咖啡</span>
+                  <span><i class="btn-icons btn-icons-tea-leaf"></i> 茶</span>
                 </span>
               </label>
             </div>
@@ -353,6 +353,7 @@ export default {
   display: inline-block;
   width: 32px;
   height: 32px;
+  vertical-align: text-bottom;
 }
 .btn-icons-tea-leaf {
   mask-image: url(../../assets/img/tea-leaf.png);
@@ -365,8 +366,11 @@ export default {
   mask-size: contain;
 }
 @media (max-width: 575px) {
+  .switch-box {
+    width: 100%;
+  }
   .switch-box-track {
-    width: 200px;
+    width: 100%;
   }
   .switch-box-track {
     font-size: 18px;
