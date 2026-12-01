@@ -157,13 +157,6 @@
                           class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 d-flex flex-wrap justifu-content-center align-items-center order-2 order-md-1"
                         >
                           <div class="pb-5">
-                            <div class="float-lg-end float-md-end floatImg ps-2 pb-4">
-                              <img
-                                src="../../assets/img/coffetea04.jpg"
-                                alt="茶葉園"
-                                class="img-fluid"
-                              />
-                            </div>
                             <p>
                               中國古代傳說認為，茶是由神農氏在嘗百草時所發現，食用後神清氣爽，因此發現了茶葉的功效。早期為藥用，但從唐朝開始，茶飲文化開始盛行於日常生活中。
                             </p>
@@ -269,6 +262,17 @@
                             </p>
                           </div>
                         </div>
+                        <div
+                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
+                        >
+                          <div class="p-0 m-0">
+                            <img
+                              src="../../assets/img/coffetea04.jpg"
+                              alt="茶葉園"
+                              class="img-fluid"
+                            />
+                          </div>
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -312,9 +316,46 @@ export default {
 <style>
 .hr-top-coffee {
   border-top: 1px solid #3e2723;
+  position: relative;
 }
 .hr-top-tea {
   border-top: 1px solid #6b8e23;
+  position: relative;
+}
+.hr-top-coffee::before {
+  position: absolute;
+  content: '';
+  top: -10px;
+  left: calc(50% - 10px);
+  width: 20px;
+  height: 20px;
+  mask-image: url(../../assets/img/coffee.png);
+  background-color: #3e2723;
+  mask-size: contain;
+  z-index: 1;
+}
+.hr-top-tea::before {
+  position: absolute;
+  content: '';
+  top: -10px;
+  left: calc(50% - 10px);
+  width: 20px;
+  height: 20px;
+  mask-image: url(../../assets/img/tea-leaf.png);
+  background-color: #6b8e23;
+  mask-size: contain;
+  z-index: 1;
+}
+.hr-top-coffee::after,
+.hr-top-tea::after {
+  position: absolute;
+  content: '';
+  top: -10px;
+  left: calc(50% - 10px);
+  width: 20px;
+  height: 20px;
+  background-color: #faf9f6;
+  z-index: 0;
 }
 .clicked {
   background-color: #4d3900;
