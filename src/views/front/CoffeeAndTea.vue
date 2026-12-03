@@ -181,8 +181,8 @@
                         >
                           <div class="p-0 m-0">
                             <img
-                              src="../../assets/img/coffetea09.jpg"
-                              alt="印尼蘇門答臘島"
+                              src="../../assets/img/coffetea10.jpg"
+                              alt="巴西"
                               class="img-fluid"
                             />
                           </div>
