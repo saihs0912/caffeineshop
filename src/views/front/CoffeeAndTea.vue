@@ -475,6 +475,7 @@
                       <div class="row">
                         <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
                           <h3>黑茶<span class="fs-6">（後發酵）</span></h3>
+                          <p>起源於明朝中期（約16世紀初）西南邊境的「茶馬古道」貿易。明太祖廢茶團後，散茶體積較大，不易長途搬運，便將茶葉製成茶餅，或稱為茶磚、茶沱。</p>
                         </div>
                         <div
                           class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
