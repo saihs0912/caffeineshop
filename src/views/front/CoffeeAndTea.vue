@@ -257,7 +257,13 @@
                               唐代流行將茶葉煮沸的「煎茶法」。宋代後，流行將茶葉製成茶餅，飲用時將茶餅磨成細粉，放入茶碗中沖泡飲用，稱作「點茶」，這也是日本抹茶的雛形。明代時朱元璋廢除茶餅形式的團茶，將茶葉改為乾炒後的散茶，也就是當今孰悉的泡茶方式。
                             </p>
                             <p>
-                              而中國的飲茶文化，也隨著時間推演，傳到世界各地，演變成不同種的形式。
+                              茶飲文化中，茶類依照茶湯顏色，分成「<span class="fw-bold">綠茶</span
+                              >」、「<span class="fw-bold">黃茶</span>」、「<span class="fw-bold"
+                                >白茶</span
+                              >」、「<span class="fw-bold">青茶（烏龍茶）</span>」、「<span
+                                class="fw-bold"
+                                >紅茶</span
+                              >」、「<span class="fw-bold">黑茶</span>」，六大茶類。
                             </p>
                           </div>
                         </div>
@@ -475,7 +481,9 @@
                       <div class="row">
                         <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
                           <h3>黑茶<span class="fs-6">（後發酵）</span></h3>
-                          <p>起源於明朝中期（約16世紀初）西南邊境的「茶馬古道」貿易。明太祖廢茶團後，散茶體積較大，不易長途搬運，便將茶葉製成茶餅，或稱為茶磚、茶沱。</p>
+                          <p>
+                            起源於明朝中期（約16世紀初）西南邊境的「茶馬古道」貿易。明太祖廢茶團後，散茶體積較大，不易長途搬運，便將茶葉製成茶餅，或稱為茶磚、茶沱。
+                          </p>
                         </div>
                         <div
                           class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
