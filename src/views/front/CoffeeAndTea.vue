@@ -380,6 +380,35 @@
                       <div class="row">
                         <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
                           <div class="pb-5">
+                            <h3>黃茶<span class="fs-6">（輕微發酵）</span></h3>
+                            <p>
+                              起於明代，最初是製茶師製作綠茶時，因為在殺青後未能及時攤晾乾燥，讓茶葉在溼熱環境下自然氧化變黃，而意外誕生的茶類。後來製茶師掌握了這項關鍵工序，並正式命名為「悶黃」，讓黃茶成為清代皇室喜愛的珍貴貢茶。
+                            </p>
+                            <p>
+                              獨特的悶黃工藝，讓它保留了綠茶的清香，且透過輕微發酵而去除了綠茶的生清味與苦澀感，喝起來比綠茶更溫潤甘甜、順口且不刮胃。
+                            </p>
+                            <p>
+                              主要產地為中國湖南（君山銀針）、四川、安徽一帶。台灣的產量極為稀少，近年僅有少數茶農嘗試以台灣茶種實驗性製作。
+                            </p>
+                          </div>
+                        </div>
+                        <div
+                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
+                        >
+                          <div class="p-0 m-0">
+                            <img
+                              src="../../assets/img/coffetea04.jpg"
+                              alt="茶葉園"
+                              class="img-fluid"
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="container">
+                      <div class="row">
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
+                          <div class="pb-5">
                             <h3>青茶／烏龍茶<span class="fs-6">（部分發酵）</span></h3>
                             <p>
                               誕生於明末清初的福建武夷山與安溪一帶。結合了綠茶的「殺青」與紅茶的「萎凋發酵」技術，發酵度約在
@@ -400,7 +429,7 @@
                           </div>
                         </div>
                         <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
+                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
                         >
                           <div class="p-0 m-0">
                             <img
@@ -414,7 +443,7 @@
                     </div>
                     <div class="container">
                       <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
                           <h3>紅茶<span class="fs-6">（全發酵）</span></h3>
                           <p>
                             出現於明代中後期的福建武夷山（正山小種），據傳是製茶過程中意外發酵過度而誕生。
@@ -431,7 +460,7 @@
                           </p>
                         </div>
                         <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
+                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
                         >
                           <div class="p-0 m-0">
                             <img
@@ -445,7 +474,7 @@
                     </div>
                     <div class="container">
                       <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
                           <div class="pb-5">
                             <p class="first-letter-big">
                               日本雖然早期以煎茶、抹茶為主，但煎茶不利長途海運外銷歐美，於是改推動紅茶外銷，賺取外匯。
@@ -465,7 +494,7 @@
                           </div>
                         </div>
                         <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
+                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
                         >
                           <div class="p-0 m-0">
                             <img
@@ -479,14 +508,24 @@
                     </div>
                     <div class="container">
                       <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
                           <h3>黑茶<span class="fs-6">（後發酵）</span></h3>
                           <p>
-                            起源於明朝中期（約16世紀初）西南邊境的「茶馬古道」貿易。明太祖廢茶團後，散茶體積較大，不易長途搬運，便將茶葉製成茶餅，或稱為茶磚、茶沱。
+                            製茶過程，萎凋、殺青、揉捻皆有。但都完成後，再透過灑水渥堆讓微生物發酵，越陳越香。
                           </p>
+                          <p>
+                            茶湯呈深紅或黑褐色，口感極度醇厚順滑、幾乎不刮胃，帶有獨特的木質香、陳香、棗香或糯米香，適合餐後去油解膩。
+                          </p>
+                          <p>
+                            「黑茶」一詞最早出現於明朝中期。早期茶葉在長途運往邊疆的過程中，歷經日曬雨淋與悶熱，意外促成微生物後發酵，逐漸演變出黑茶的獨特風味。
+                          </p>
+                          <p>
+                            自明太祖下令「廢團改散」後，民間普遍改製散茶，但散茶體積蓬鬆、不易長途馱運，邊銷茶便發展出蒸壓緊實的工藝，製成茶磚、茶餅或茶沱（當然也有部分保留散茶形式）。
+                          </p>
+                          <p>在傳統茶類分類中，最廣為人知的普洱茶也被歸類為黑茶的一種。</p>
                         </div>
                         <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
+                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
                         >
                           <div class="p-0 m-0">
                             <img
