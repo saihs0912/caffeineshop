@@ -327,18 +327,6 @@
                             <p>
                               著名的綠茶為碧螺春、三峽龍井等。此外，台灣常見的手搖飲，也多使用南投名間鄉所生產的綠茶。
                             </p>
-                            <p class="first-letter-big">
-                              日本的綠茶則以煎茶為主，與台灣的綠茶不同，「殺青」程序使用蒸菁法（高溫短時水蒸氣），能保留較多葉綠素與胺基酸。茶湯偏翠綠，帶有鮮甜感與青草、海苔般的鮮味。
-                            </p>
-                            <p>
-                              中國宋代，僧侶榮西將「點茶」隨返國帶回日本，發展出「抹茶」，並推廣與種植茶葉。起初為僧侶修行時的飲品，後來流行於武士與貴族階級。
-                            </p>
-                            <p>
-                              江戶時代，為了使茶飲更加大眾化，發展出了煎茶，成為現今最受歡迎的日本茶。但無論是抹茶或是煎茶，都無疑是日本兩條主要的飲茶文化。
-                            </p>
-                            <p>
-                              而煎茶在加入玄米後，帶有穀香，成為玄米茶。若以高溫焙炒，香氣濃郁，則成為焙茶。都成為現今日本的主流飲茶文化之一。
-                            </p>
                           </div>
                         </div>
                         <div
@@ -357,6 +345,37 @@
                     <div class="container">
                       <div class="row">
                         <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
+                          <div class="pb-5">
+                            <p class="first-letter-big">
+                              日本的綠茶則以煎茶為主，與台灣的綠茶不同，「殺青」程序使用蒸菁法（高溫短時水蒸氣），能保留較多葉綠素與胺基酸。茶湯偏翠綠，帶有鮮甜感與青草、海苔般的鮮味。
+                            </p>
+                            <p>
+                              中國宋代，僧侶榮西將「點茶」隨返國帶回日本，發展出「抹茶」，並推廣與種植茶葉。起初為僧侶修行時的飲品，後來流行於武士與貴族階級。
+                            </p>
+                            <p>
+                              江戶時代，為了使茶飲更加大眾化，發展出了煎茶，成為現今最受歡迎的日本茶。但無論是抹茶或是煎茶，都無疑是日本兩條主要的飲茶文化。
+                            </p>
+                            <p>
+                              而煎茶在加入玄米後，帶有穀香，成為玄米茶。若以高溫焙炒，香氣濃郁，則成為焙茶。都成為現今日本的主流飲茶文化之一。
+                            </p>
+                          </div>
+                        </div>
+                        <div
+                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
+                        >
+                          <div class="p-0 m-0">
+                            <img
+                              src="../../assets/img/coffetea04.jpg"
+                              alt="茶葉園"
+                              class="img-fluid"
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="container">
+                      <div class="row">
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
                           <h3>白茶<span class="fs-6">（微發酵）</span></h3>
                           <p>
                             因茶芽表面滿披的白色茸毛（白毫），且沖泡前茶葉看起來覆蓋著一層白，因而得名。
@@ -372,7 +391,7 @@
                           </p>
                         </div>
                         <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
+                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
                         >
                           <div class="p-0 m-0">
                             <img
@@ -386,7 +405,7 @@
                     </div>
                     <div class="container">
                       <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
                           <div class="pb-5">
                             <h3>黃茶<span class="fs-6">（輕微發酵）</span></h3>
                             <p>
@@ -401,7 +420,7 @@
                           </div>
                         </div>
                         <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
+                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
                         >
                           <div class="p-0 m-0">
                             <img
