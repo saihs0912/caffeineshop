@@ -281,7 +281,7 @@
                           <div class="p-0 m-0">
                             <img
                               src="../../assets/img/coffetea04.jpg"
-                              alt="茶葉園"
+                              alt="茶樹"
                               class="img-fluid"
                             />
                           </div>
@@ -307,7 +307,7 @@
                           <div class="p-0 m-0">
                             <img
                               src="../../assets/img/coffetea05.jpg"
-                              alt="紅茶"
+                              alt="綠茶"
                               class="img-fluid"
                             />
                           </div>
@@ -334,8 +334,8 @@
                         >
                           <div class="p-0 m-0">
                             <img
-                              src="../../assets/img/coffetea04.jpg"
-                              alt="茶葉園"
+                              src="../../assets/img/coffetea13.jpg"
+                              alt="阿里山茶園"
                               class="img-fluid"
                             />
                           </div>
@@ -365,8 +365,8 @@
                         >
                           <div class="p-0 m-0">
                             <img
-                              src="../../assets/img/coffetea04.jpg"
-                              alt="茶葉園"
+                              src="../../assets/img/coffetea14.jpg"
+                              alt="抹茶"
                               class="img-fluid"
                             />
                           </div>
@@ -395,8 +395,8 @@
                         >
                           <div class="p-0 m-0">
                             <img
-                              src="../../assets/img/coffetea05.jpg"
-                              alt="紅茶"
+                              src="../../assets/img/coffetea15.jpg"
+                              alt="白茶"
                               class="img-fluid"
                             />
                           </div>
@@ -424,8 +424,8 @@
                         >
                           <div class="p-0 m-0">
                             <img
-                              src="../../assets/img/coffetea04.jpg"
-                              alt="茶葉園"
+                              src="../../assets/img/coffetea16.jpg"
+                              alt="黃茶"
                               class="img-fluid"
                             />
                           </div>
@@ -434,7 +434,7 @@
                     </div>
                     <div class="container">
                       <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
                           <div class="pb-5">
                             <h3>青茶／烏龍茶<span class="fs-6">（部分發酵）</span></h3>
                             <p>
@@ -456,12 +456,12 @@
                           </div>
                         </div>
                         <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
+                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
                         >
                           <div class="p-0 m-0">
                             <img
-                              src="../../assets/img/coffetea04.jpg"
-                              alt="茶葉園"
+                              src="../../assets/img/coffetea17.jpg"
+                              alt="烏龍茶"
                               class="img-fluid"
                             />
                           </div>
@@ -470,7 +470,7 @@
                     </div>
                     <div class="container">
                       <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
                           <h3>紅茶<span class="fs-6">（全發酵）</span></h3>
                           <p>
                             出現於明代中後期的福建武夷山（正山小種），據傳是製茶過程中意外發酵過度而誕生。
@@ -487,11 +487,11 @@
                           </p>
                         </div>
                         <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
+                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
                         >
                           <div class="p-0 m-0">
                             <img
-                              src="../../assets/img/coffetea05.jpg"
+                              src="../../assets/img/coffetea18.jpg"
                               alt="紅茶"
                               class="img-fluid"
                             />
@@ -501,7 +501,7 @@
                     </div>
                     <div class="container">
                       <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
                           <div class="pb-5">
                             <p class="first-letter-big">
                               日本雖然早期以煎茶、抹茶為主，但煎茶不利長途海運外銷歐美，於是改推動紅茶外銷，賺取外匯。
@@ -521,12 +521,12 @@
                           </div>
                         </div>
                         <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
+                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
                         >
                           <div class="p-0 m-0">
                             <img
-                              src="../../assets/img/coffetea04.jpg"
-                              alt="茶葉園"
+                              src="../../assets/img/coffetea19.jpg"
+                              alt="英式下午茶"
                               class="img-fluid"
                             />
                           </div>
@@ -535,7 +535,7 @@
                     </div>
                     <div class="container">
                       <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
                           <h3>黑茶<span class="fs-6">（後發酵）</span></h3>
                           <p>
                             製茶過程，萎凋、殺青、揉捻皆有。但都完成後，再透過灑水渥堆讓微生物發酵，越陳越香。
@@ -552,12 +552,12 @@
                           <p>在傳統茶類分類中，最廣為人知的普洱茶也被歸類為黑茶的一種。</p>
                         </div>
                         <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
+                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
                         >
                           <div class="p-0 m-0">
                             <img
-                              src="../../assets/img/coffetea07.jpg"
-                              alt="英式下午茶"
+                              src="../../assets/img/coffetea20.jpg"
+                              alt="普洱茶"
                               class="img-fluid"
                             />
                           </div>
