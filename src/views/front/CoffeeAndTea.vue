@@ -253,313 +253,389 @@
                   <div v-else class="col-12">
                     <div class="container hr-top-tea">
                       <div class="row">
-                        <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 d-flex flex-wrap justifu-content-center align-items-center order-2 order-md-1"
-                        >
-                          <div class="pb-5">
-                            <h3>起源</h3>
-                            <p>
-                              中國古代傳說，茶葉是由神農氏在嘗百草時所發現，食用後有提神的功效。早期為藥用，三國時代後社會上喝茶的風氣盛行，更在唐代之後，茶飲文化開始步入人們日常生活中。
-                            </p>
-                            <p>
-                              唐代流行將茶葉煮沸的「煎茶法」。宋代後，流行將茶葉製成茶餅，飲用時將茶餅磨成細粉，放入茶碗中沖泡飲用，稱作「點茶」，這也是日本抹茶的雛形。明代時朱元璋廢除茶餅形式的團茶，將茶葉改為乾炒後的散茶，也就是當今孰悉的泡茶方式。
-                            </p>
-                            <p>
-                              茶飲文化中，茶類依照茶湯顏色，分成「<span class="fw-bold">綠茶</span
-                              >」、「<span class="fw-bold">黃茶</span>」、「<span class="fw-bold"
-                                >白茶</span
-                              >」、「<span class="fw-bold">青茶（烏龍茶）</span>」、「<span
-                                class="fw-bold"
-                                >紅茶</span
-                              >」、「<span class="fw-bold">黑茶</span>」，六大茶類。
-                            </p>
-                          </div>
-                        </div>
-                        <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
-                        >
-                          <div class="p-0 m-0">
-                            <img
-                              src="../../assets/img/coffetea04.jpg"
-                              alt="茶樹"
-                              class="img-fluid"
-                            />
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="container">
-                      <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
-                          <h3>綠茶<span class="fs-6">（不發酵）</span></h3>
-                          <p>傳說中的神農氏是直接以鮮葉煮水，當時尚未演化出人工的製茶程序。</p>
-                          <p>
-                            到了漢代至唐代，才逐步產生了現今的「殺青」、「揉捻」、「乾燥」等茶葉加工程序。綠茶也是當今歷史最悠久的茶類。
-                          </p>
-                          <p>
-                            風味最大保留茶葉原始的香氣與鮮味，茶湯呈現翠綠色或黃綠色，富含兒茶素與茶多酚，熱飲冷泡皆宜。
-                          </p>
-                          <p>綠茶除了中國外，也逐步推廣到國外，例如台灣、日本、朝鮮。</p>
-                        </div>
-                        <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
-                        >
-                          <div class="p-0 m-0">
-                            <img
-                              src="../../assets/img/coffetea05.jpg"
-                              alt="綠茶"
-                              class="img-fluid"
-                            />
+                        <div class="col-12">
+                          <div class="container bg-white rounded-3 mt-5 mb-3 shadow-sm">
+                            <div class="row">
+                              <div
+                                class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1"
+                              >
+                                <div class="pb-5">
+                                  <h3>起源</h3>
+                                  <p>
+                                    中國古代傳說，茶葉是由神農氏在嘗百草時所發現，食用後有提神的功效。早期為藥用，三國時代後社會上喝茶的風氣盛行，更在唐代之後，茶飲文化開始步入人們日常生活中。
+                                  </p>
+                                  <p>
+                                    唐代流行將茶葉煮沸的「煎茶法」。宋代後，流行將茶葉製成茶餅，飲用時將茶餅磨成細粉，放入茶碗中沖泡飲用，稱作「點茶」，這也是日本抹茶的雛形。明代時朱元璋廢除茶餅形式的團茶，將茶葉改為乾炒後的散茶，也就是當今孰悉的泡茶方式。
+                                  </p>
+                                  <p>
+                                    茶飲文化中，茶類依照茶湯顏色，分成「<span class="fw-bold"
+                                      >綠茶</span
+                                    >」、「<span class="fw-bold">黃茶</span>」、「<span
+                                      class="fw-bold"
+                                      >白茶</span
+                                    >」、「<span class="fw-bold">青茶（烏龍茶）</span>」、「<span
+                                      class="fw-bold"
+                                      >紅茶</span
+                                    >」、「<span class="fw-bold">黑茶</span>」，六大茶類。
+                                  </p>
+                                </div>
+                              </div>
+                              <div
+                                class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
+                              >
+                                <div class="p-0 m-0">
+                                  <img
+                                    src="../../assets/img/coffetea04.jpg"
+                                    alt="茶樹"
+                                    class="img-fluid"
+                                  />
+                                </div>
+                              </div>
+                            </div>
                           </div>
                         </div>
                       </div>
                     </div>
                     <div class="container">
                       <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
-                          <div class="pb-5">
-                            <p class="first-letter-big">
-                              台灣以著名烏龍茶、紅茶等著名。但仍有產出少量的綠茶。
-                            </p>
-                            <p>
-                              「殺青」程序以炒菁法（鍋爐翻炒）來抑制茶葉的發酵，能帶出獨特的萎凋香與熟香。
-                            </p>
-                            <p>
-                              著名的綠茶為碧螺春、三峽龍井等。此外，台灣常見的手搖飲，也多使用南投名間鄉所生產的綠茶。
-                            </p>
-                          </div>
-                        </div>
-                        <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
-                        >
-                          <div class="p-0 m-0">
-                            <img
-                              src="../../assets/img/coffetea13.jpg"
-                              alt="阿里山茶園"
-                              class="img-fluid"
-                            />
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="container">
-                      <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
-                          <div class="pb-5">
-                            <p class="first-letter-big">
-                              日本的綠茶則以煎茶為主，與台灣的綠茶不同，「殺青」程序使用蒸菁法（高溫短時水蒸氣），能保留較多葉綠素與胺基酸。茶湯偏翠綠，帶有鮮甜感與青草、海苔般的鮮味。
-                            </p>
-                            <p>
-                              中國宋代，僧侶榮西將「點茶」隨返國帶回日本，發展出「抹茶」，並推廣與種植茶葉。起初為僧侶修行時的飲品，後來流行於武士與貴族階級。
-                            </p>
-                            <p>
-                              江戶時代，為了使茶飲更加大眾化，發展出了煎茶，成為現今最受歡迎的日本茶。但無論是抹茶或是煎茶，都無疑是日本兩條主要的飲茶文化。
-                            </p>
-                            <p>
-                              而煎茶在加入玄米後，帶有穀香，成為玄米茶。若以高溫焙炒，香氣濃郁，則成為焙茶。都成為現今日本的主流飲茶文化之一。
-                            </p>
-                          </div>
-                        </div>
-                        <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
-                        >
-                          <div class="p-0 m-0">
-                            <img
-                              src="../../assets/img/coffetea14.jpg"
-                              alt="抹茶"
-                              class="img-fluid"
-                            />
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="container">
-                      <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
-                          <h3>白茶<span class="fs-6">（微發酵）</span></h3>
-                          <p>
-                            因茶芽表面滿披的白色茸毛（白毫），且沖泡前茶葉看起來覆蓋著一層白，因而得名。
-                          </p>
-                          <p>
-                            起源於中國福建。早期因製法最簡樸，即「不揉不炒」，僅靠陽光萎凋與乾燥的輕微發酵茶。
-                          </p>
-                          <p>
-                            製程不經揉捻，茶葉維持完整自然形態。茶湯清澈杏黃，滋味極為清甜柔和，幾乎沒有苦澀味，適合不習慣濃茶的新手。
-                          </p>
-                          <p>
-                            台灣的產地以三峽、坪林、阿里山為主。代表茶葉為白毫銀針、白牡丹、貢眉、壽眉等。
-                          </p>
-                        </div>
-                        <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
-                        >
-                          <div class="p-0 m-0">
-                            <img
-                              src="../../assets/img/coffetea15.jpg"
-                              alt="白茶"
-                              class="img-fluid"
-                            />
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="container">
-                      <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
-                          <div class="pb-5">
-                            <h3>黃茶<span class="fs-6">（輕微發酵）</span></h3>
-                            <p>
-                              起於明代，最初是製茶師製作綠茶時，因為在殺青後未能及時攤晾乾燥，讓茶葉在溼熱環境下自然氧化變黃，而意外誕生的茶類。後來製茶師掌握了這項關鍵工序，並正式命名為「悶黃」，讓黃茶成為清代皇室喜愛的珍貴貢茶。
-                            </p>
-                            <p>
-                              獨特的悶黃工藝，讓它保留了綠茶的清香，且透過輕微發酵而去除了綠茶的生清味與苦澀感，喝起來比綠茶更溫潤甘甜、順口且不刮胃。
-                            </p>
-                            <p>
-                              主要產地為中國湖南（君山銀針）、四川、安徽一帶。台灣的產量極為稀少，近年僅有少數茶農嘗試以台灣茶種實驗性製作。
-                            </p>
-                          </div>
-                        </div>
-                        <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
-                        >
-                          <div class="p-0 m-0">
-                            <img
-                              src="../../assets/img/coffetea16.jpg"
-                              alt="黃茶"
-                              class="img-fluid"
-                            />
+                        <div class="col-12">
+                          <div class="container bg-white rounded-3 mb-3 shadow-sm">
+                            <div class="row">
+                              <div class="col-12">
+                                <div class="container">
+                                  <div class="row">
+                                    <div
+                                      class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2"
+                                    >
+                                      <h3>綠茶<span class="fs-6">（不發酵）</span></h3>
+                                      <p>
+                                        傳說中的神農氏是直接以鮮葉煮水，當時尚未演化出人工的製茶程序。
+                                      </p>
+                                      <p>
+                                        到了漢代至唐代，才逐步產生了現今的「殺青」、「揉捻」、「乾燥」等茶葉加工程序。綠茶也是當今歷史最悠久的茶類。
+                                      </p>
+                                      <p>
+                                        風味最大保留茶葉原始的香氣與鮮味，茶湯呈現翠綠色或黃綠色，富含兒茶素與茶多酚，熱飲冷泡皆宜。
+                                      </p>
+                                      <p>
+                                        綠茶除了中國外，也逐步推廣到國外，例如台灣、日本、朝鮮。
+                                      </p>
+                                    </div>
+                                    <div
+                                      class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
+                                    >
+                                      <div class="p-0 m-0">
+                                        <img
+                                          src="../../assets/img/coffetea05.jpg"
+                                          alt="綠茶"
+                                          class="img-fluid"
+                                        />
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="container">
+                                  <div class="row">
+                                    <div
+                                      class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1"
+                                    >
+                                      <div class="pb-5">
+                                        <p class="first-letter-big">
+                                          台灣以著名烏龍茶、紅茶等著名。但仍有產出少量的綠茶。
+                                        </p>
+                                        <p>
+                                          「殺青」程序以炒菁法（鍋爐翻炒）來抑制茶葉的發酵，能帶出獨特的萎凋香與熟香。
+                                        </p>
+                                        <p>
+                                          著名的綠茶為碧螺春、三峽龍井等。此外，台灣常見的手搖飲，也多使用南投名間鄉所生產的綠茶。
+                                        </p>
+                                      </div>
+                                    </div>
+                                    <div
+                                      class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
+                                    >
+                                      <div class="p-0 m-0">
+                                        <img
+                                          src="../../assets/img/coffetea13.jpg"
+                                          alt="阿里山茶園"
+                                          class="img-fluid"
+                                        />
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="container">
+                                  <div class="row">
+                                    <div
+                                      class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2"
+                                    >
+                                      <div class="pb-5">
+                                        <p class="first-letter-big">
+                                          日本的綠茶則以煎茶為主，與台灣的綠茶不同，「殺青」程序使用蒸菁法（高溫短時水蒸氣），能保留較多葉綠素與胺基酸。茶湯偏翠綠，帶有鮮甜感與青草、海苔般的鮮味。
+                                        </p>
+                                        <p>
+                                          中國宋代，僧侶榮西將「點茶」隨返國帶回日本，發展出「抹茶」，並推廣與種植茶葉。起初為僧侶修行時的飲品，後來流行於武士與貴族階級。
+                                        </p>
+                                        <p>
+                                          江戶時代，為了使茶飲更加大眾化，發展出了煎茶，成為現今最受歡迎的日本茶。但無論是抹茶或是煎茶，都無疑是日本兩條主要的飲茶文化。
+                                        </p>
+                                        <p>
+                                          而煎茶在加入玄米後，帶有穀香，成為玄米茶。若以高溫焙炒，香氣濃郁，則成為焙茶。都成為現今日本的主流飲茶文化之一。
+                                        </p>
+                                      </div>
+                                    </div>
+                                    <div
+                                      class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
+                                    >
+                                      <div class="p-0 m-0">
+                                        <img
+                                          src="../../assets/img/coffetea14.jpg"
+                                          alt="抹茶"
+                                          class="img-fluid"
+                                        />
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
                           </div>
                         </div>
                       </div>
                     </div>
                     <div class="container">
                       <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
-                          <div class="pb-5">
-                            <h3>青茶／烏龍茶<span class="fs-6">（部分發酵）</span></h3>
-                            <p>
-                              誕生於明末清初的福建武夷山與安溪一帶。結合了綠茶的「殺青」與紅茶的「萎凋發酵」技術，發酵度約在
-                              15%～70% 左右。
-                            </p>
-                            <p>
-                              風味介於綠茶的清爽與紅茶的醇厚之間，最大的特色是香氣豐富、口感圓潤且回甘明顯。
-                            </p>
-                            <p>
-                              19世紀隨英國商人約翰·陶德（John
-                              Dodd）傳入台灣後，在台灣發揚光大，在歐美以「Formosa
-                              Oolong」（福爾摩沙烏龍）知名。
-                            </p>
-                            <p>
-                              台灣多海拔1000公尺以上高山，日夜溫差大、雲霧繚繞，最適合種植高山茶。且依產區、發酵及烘培程度、從高山清香到重發酵蜜香都有。
-                            </p>
-                            <p>代表為阿里山高山烏龍、凍頂烏龍、東方美人、木柵鐵觀音等等。</p>
-                          </div>
-                        </div>
-                        <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
-                        >
-                          <div class="p-0 m-0">
-                            <img
-                              src="../../assets/img/coffetea17.jpg"
-                              alt="烏龍茶"
-                              class="img-fluid"
-                            />
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="container">
-                      <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
-                          <h3>紅茶<span class="fs-6">（全發酵）</span></h3>
-                          <p>
-                            出現於明代中後期的福建武夷山（正山小種），據傳是製茶過程中意外發酵過度而誕生。
-                          </p>
-                          <p>
-                            經過萎凋、揉捻，以及完全發酵，茶湯呈迷人的琥珀紅或豔紅色。口感比綠茶及青茶更加醇厚飽滿，常帶有熟果香、花香、蜜香等，易回甘。也很適合搭配牛奶或甜點食用。
-                          </p>
-                          <p class="first-letter-big">
-                            台灣於日治時代，成功培育阿薩姆紅茶來代表「Formosa
-                            Tea」，並大力推廣，對抗來自英國的立頓紅茶，也就是孰知的「日東紅茶」。
-                          </p>
-                          <p>
-                            最具代表性的為日月潭紅玉（台茶18號）、阿薩姆紅茶（台茶8號），以及紅韻紅茶（台茶21號）等。
-                          </p>
-                        </div>
-                        <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
-                        >
-                          <div class="p-0 m-0">
-                            <img
-                              src="../../assets/img/coffetea18.jpg"
-                              alt="紅茶"
-                              class="img-fluid"
-                            />
+                        <div class="col-12">
+                          <div class="container bg-white rounded-3 mb-3 shadow-sm">
+                            <div class="row">
+                              <div
+                                class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1"
+                              >
+                                <h3>白茶<span class="fs-6">（微發酵）</span></h3>
+                                <p>
+                                  因茶芽表面滿披的白色茸毛（白毫），且沖泡前茶葉看起來覆蓋著一層白，因而得名。
+                                </p>
+                                <p>
+                                  起源於中國福建。早期因製法最簡樸，即「不揉不炒」，僅靠陽光萎凋與乾燥的輕微發酵茶。
+                                </p>
+                                <p>
+                                  製程不經揉捻，茶葉維持完整自然形態。茶湯清澈杏黃，滋味極為清甜柔和，幾乎沒有苦澀味，適合不習慣濃茶的新手。
+                                </p>
+                                <p>
+                                  台灣的產地以三峽、坪林、阿里山為主。代表茶葉為白毫銀針、白牡丹、貢眉、壽眉等。
+                                </p>
+                              </div>
+                              <div
+                                class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
+                              >
+                                <div class="p-0 m-0">
+                                  <img
+                                    src="../../assets/img/coffetea15.jpg"
+                                    alt="白茶"
+                                    class="img-fluid"
+                                  />
+                                </div>
+                              </div>
+                            </div>
                           </div>
                         </div>
                       </div>
                     </div>
                     <div class="container">
                       <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
-                          <div class="pb-5">
-                            <p class="first-letter-big">
-                              日本雖然早期以煎茶、抹茶為主，但煎茶不利長途海運外銷歐美，於是改推動紅茶外銷，賺取外匯。
-                            </p>
-                            <p>
-                              隨著二戰戰敗，經濟停滯，紅茶的生產也逐漸衰敗。但卻在平成後，紅茶又逐漸復甦，成為今日大家知曉的和紅茶，以獨特的風味重新進入市場。
-                            </p>
-                            <p class="first-letter-big">
-                              歐洲於17世紀初，由荷蘭東印度公司，從中國引進第一批茶葉至荷蘭，很快成為該國上流社會的飲品，並從此傳播到西歐其他國家。
-                            </p>
-                            <p>
-                              1662年，葡萄牙公主與英國國王成婚，並將其飲茶習慣帶至英國皇室及其貴族圈，最終融入於英國百姓日常生活中。
-                            </p>
-                            <p>
-                              與此同時，英國政府為了打破中國壟斷茶葉的生產，派人到中國偽裝成當地商人，竊取茶種子及幼苗，以及製茶工藝。接著將技術與茶種跟茶苗帶至英屬印度，種植於大吉嶺及阿薩姆，成為現今孰悉的紅茶產地。這就是歷史上有名的偷茶事件。
-                            </p>
-                          </div>
-                        </div>
-                        <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
-                        >
-                          <div class="p-0 m-0">
-                            <img
-                              src="../../assets/img/coffetea19.jpg"
-                              alt="英式下午茶"
-                              class="img-fluid"
-                            />
+                        <div class="col-12">
+                          <div class="container bg-white rounded-3 mb-3 shadow-sm">
+                            <div class="row">
+                              <div
+                                class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2"
+                              >
+                                <div class="pb-5">
+                                  <h3>黃茶<span class="fs-6">（輕微發酵）</span></h3>
+                                  <p>
+                                    起於明代，最初是製茶師製作綠茶時，因為在殺青後未能及時攤晾乾燥，讓茶葉在溼熱環境下自然氧化變黃，而意外誕生的茶類。後來製茶師掌握了這項關鍵工序，並正式命名為「悶黃」，讓黃茶成為清代皇室喜愛的珍貴貢茶。
+                                  </p>
+                                  <p>
+                                    獨特的悶黃工藝，讓它保留了綠茶的清香，且透過輕微發酵而去除了綠茶的生清味與苦澀感，喝起來比綠茶更溫潤甘甜、順口且不刮胃。
+                                  </p>
+                                  <p>
+                                    主要產地為中國湖南（君山銀針）、四川、安徽一帶。台灣的產量極為稀少，近年僅有少數茶農嘗試以台灣茶種實驗性製作。
+                                  </p>
+                                </div>
+                              </div>
+                              <div
+                                class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
+                              >
+                                <div class="p-0 m-0">
+                                  <img
+                                    src="../../assets/img/coffetea16.jpg"
+                                    alt="黃茶"
+                                    class="img-fluid"
+                                  />
+                                </div>
+                              </div>
+                            </div>
                           </div>
                         </div>
                       </div>
                     </div>
                     <div class="container">
                       <div class="row">
-                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
-                          <h3>黑茶<span class="fs-6">（後發酵）</span></h3>
-                          <p>
-                            製茶過程，萎凋、殺青、揉捻皆有。但都完成後，再透過灑水渥堆讓微生物發酵，越陳越香。
-                          </p>
-                          <p>
-                            茶湯呈深紅或黑褐色，口感極度醇厚順滑、幾乎不刮胃，帶有獨特的木質香、陳香、棗香或糯米香，適合餐後去油解膩。
-                          </p>
-                          <p>
-                            「黑茶」一詞最早出現於明朝中期。早期茶葉在長途運往邊疆的過程中，歷經日曬雨淋與悶熱，意外促成微生物後發酵，逐漸演變出黑茶的獨特風味。
-                          </p>
-                          <p>
-                            自明太祖下令「廢團改散」後，民間普遍改製散茶，但散茶體積蓬鬆、不易長途馱運，邊銷茶便發展出蒸壓緊實的工藝，製成茶磚、茶餅或茶沱（當然也有部分保留散茶形式）。
-                          </p>
-                          <p>在傳統茶類分類中，最廣為人知的普洱茶也被歸類為黑茶的一種。</p>
+                        <div class="col-12">
+                          <div class="container bg-white rounded-3 mb-3 shadow-sm">
+                            <div class="row">
+                              <div
+                                class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1"
+                              >
+                                <div class="pb-5">
+                                  <h3>青茶／烏龍茶<span class="fs-6">（部分發酵）</span></h3>
+                                  <p>
+                                    誕生於明末清初的福建武夷山與安溪一帶。結合了綠茶的「殺青」與紅茶的「萎凋發酵」技術，發酵度約在
+                                    15%～70% 左右。
+                                  </p>
+                                  <p>
+                                    風味介於綠茶的清爽與紅茶的醇厚之間，最大的特色是香氣豐富、口感圓潤且回甘明顯。
+                                  </p>
+                                  <p>
+                                    19世紀隨英國商人約翰·陶德（John
+                                    Dodd）傳入台灣後，在台灣發揚光大，在歐美以「Formosa
+                                    Oolong」（福爾摩沙烏龍）知名。
+                                  </p>
+                                  <p>
+                                    台灣多海拔1000公尺以上高山，日夜溫差大、雲霧繚繞，最適合種植高山茶。且依產區、發酵及烘培程度、從高山清香到重發酵蜜香都有。
+                                  </p>
+                                  <p>代表為阿里山高山烏龍、凍頂烏龍、東方美人、木柵鐵觀音等等。</p>
+                                </div>
+                              </div>
+                              <div
+                                class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
+                              >
+                                <div class="p-0 m-0">
+                                  <img
+                                    src="../../assets/img/coffetea17.jpg"
+                                    alt="烏龍茶"
+                                    class="img-fluid"
+                                  />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
                         </div>
-                        <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
-                        >
-                          <div class="p-0 m-0">
-                            <img
-                              src="../../assets/img/coffetea20.jpg"
-                              alt="普洱茶"
-                              class="img-fluid"
-                            />
+                      </div>
+                    </div>
+                    <div class="container">
+                      <div class="row">
+                        <div class="col-12">
+                          <div class="container bg-white rounded-3 mb-3 shadow-sm">
+                            <div class="row">
+                              <div class="container">
+                                <div class="row">
+                                  <div
+                                    class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2"
+                                  >
+                                    <h3>紅茶<span class="fs-6">（全發酵）</span></h3>
+                                    <p>
+                                      出現於明代中後期的福建武夷山（正山小種），據傳是製茶過程中意外發酵過度而誕生。
+                                    </p>
+                                    <p>
+                                      經過萎凋、揉捻，以及完全發酵，茶湯呈迷人的琥珀紅或豔紅色。口感比綠茶及青茶更加醇厚飽滿，常帶有熟果香、花香、蜜香等，易回甘。也很適合搭配牛奶或甜點食用。
+                                    </p>
+                                    <p class="first-letter-big">
+                                      台灣於日治時代，成功培育阿薩姆紅茶來代表「Formosa
+                                      Tea」，並大力推廣，對抗來自英國的立頓紅茶，也就是孰知的「日東紅茶」。
+                                    </p>
+                                    <p>
+                                      最具代表性的為日月潭紅玉（台茶18號）、阿薩姆紅茶（台茶8號），以及紅韻紅茶（台茶21號）等。
+                                    </p>
+                                  </div>
+                                  <div
+                                    class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
+                                  >
+                                    <div class="p-0 m-0">
+                                      <img
+                                        src="../../assets/img/coffetea18.jpg"
+                                        alt="紅茶"
+                                        class="img-fluid"
+                                      />
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="container">
+                                <div class="row">
+                                  <div
+                                    class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1"
+                                  >
+                                    <div class="pb-5">
+                                      <p class="first-letter-big">
+                                        日本雖然早期以煎茶、抹茶為主，但煎茶不利長途海運外銷歐美，於是改推動紅茶外銷，賺取外匯。
+                                      </p>
+                                      <p>
+                                        隨著二戰戰敗，經濟停滯，紅茶的生產也逐漸衰敗。但卻在平成後，紅茶又逐漸復甦，成為今日大家知曉的和紅茶，以獨特的風味重新進入市場。
+                                      </p>
+                                      <p class="first-letter-big">
+                                        歐洲於17世紀初，由荷蘭東印度公司，從中國引進第一批茶葉至荷蘭，很快成為該國上流社會的飲品，並從此傳播到西歐其他國家。
+                                      </p>
+                                      <p>
+                                        1662年，葡萄牙公主與英國國王成婚，並將其飲茶習慣帶至英國皇室及其貴族圈，最終融入於英國百姓日常生活中。
+                                      </p>
+                                      <p>
+                                        與此同時，英國政府為了打破中國壟斷茶葉的生產，派人到中國偽裝成當地商人，竊取茶種子及幼苗，以及製茶工藝。接著將技術與茶種跟茶苗帶至英屬印度，種植於大吉嶺及阿薩姆，成為現今孰悉的紅茶產地。這就是歷史上有名的偷茶事件。
+                                      </p>
+                                    </div>
+                                  </div>
+                                  <div
+                                    class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
+                                  >
+                                    <div class="p-0 m-0">
+                                      <img
+                                        src="../../assets/img/coffetea19.jpg"
+                                        alt="英式下午茶"
+                                        class="img-fluid"
+                                      />
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="container">
+                      <div class="row">
+                        <div class="col-12">
+                          <div class="container bg-white rounded-3 mb-3 shadow-sm">
+                            <div class="row">
+                              <div
+                                class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2"
+                              >
+                                <h3>黑茶<span class="fs-6">（後發酵）</span></h3>
+                                <p>
+                                  製茶過程，萎凋、殺青、揉捻皆有。但都完成後，再透過灑水渥堆讓微生物發酵，越陳越香。
+                                </p>
+                                <p>
+                                  茶湯呈深紅或黑褐色，口感極度醇厚順滑、幾乎不刮胃，帶有獨特的木質香、陳香、棗香或糯米香，適合餐後去油解膩。
+                                </p>
+                                <p>
+                                  「黑茶」一詞最早出現於明朝中期。早期茶葉在長途運往邊疆的過程中，歷經日曬雨淋與悶熱，意外促成微生物後發酵，逐漸演變出黑茶的獨特風味。
+                                </p>
+                                <p>
+                                  自明太祖下令「廢團改散」後，民間普遍改製散茶，但散茶體積蓬鬆、不易長途馱運，邊銷茶便發展出蒸壓緊實的工藝，製成茶磚、茶餅或茶沱（當然也有部分保留散茶形式）。
+                                </p>
+                                <p>在傳統茶類分類中，最廣為人知的普洱茶也被歸類為黑茶的一種。</p>
+                              </div>
+                              <div
+                                class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
+                              >
+                                <div class="p-0 m-0">
+                                  <img
+                                    src="../../assets/img/coffetea20.jpg"
+                                    alt="普洱茶"
+                                    class="img-fluid"
+                                  />
+                                </div>
+                              </div>
+                            </div>
                           </div>
                         </div>
                       </div>
