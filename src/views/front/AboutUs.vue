@@ -13,10 +13,8 @@
                   <div class="col-12">
                     <div class="container">
                       <div class="row">
-                        <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 d-flex flex-wrap justifu-content-center align-items-center order-2 order-md-1"
-                        >
-                          <h3 class="mb-3 w-100">我們是誰？</h3>
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
+                          <h3>我們是誰？</h3>
                           <p>一群在咖啡、茶飲上注入熱情與心血、志同道合的友人們</p>
                           <p>經過長時間的合作、討論、募集資金，並確認經營方向</p>
                           <p>終於成功地開張了這間以咖啡因商品為主的網路商店</p>
@@ -66,10 +64,8 @@
                   <div class="col-12">
                     <div class="container">
                       <div class="row">
-                        <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 d-flex flex-wrap justifu-content-center align-items-center order-2 order-md-2"
-                        >
-                          <h3 class="mb-3 w-100">一間存在於網路的商店</h3>
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
+                          <h3>一間存在於網路的商店</h3>
                           <p>雖然我們沒有實體店面，依然可以滿足您的需求</p>
                           <p>打開官網，動一動手指或滑鼠，就可以輕鬆選購、下單</p>
                           <p>不時也會推出優惠折扣活動，下手更划算</p>
@@ -119,10 +115,8 @@
                   <div class="col-12">
                     <div class="container">
                       <div class="row">
-                        <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 d-flex flex-wrap justifu-content-center align-items-center order-2 order-md-1"
-                        >
-                          <h3 class="mb-3 w-100">因咖啡因，所以我們存在</h3>
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
+                          <h3>因咖啡因，所以我們存在</h3>
                           <p>在您的生活中，一定有需要攝取咖啡因的狀況</p>
                           <p>我們開設網路商店就是為了此刻而存在</p>
                           <p>無論是起床、工作、甚至假日來杯咖啡或茶</p>
@@ -172,14 +166,12 @@
                   <div class="col-12">
                     <div class="container">
                       <div class="row">
-                        <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 d-flex flex-wrap justifu-content-center align-items-center order-2 order-md-2"
-                        >
-                          <h3 class="mb-3 w-100">咖啡</h3>
-                          <p class="w-100">咖啡豆的產地來自巴西、印尼、哥倫比亞、牙買加等</p>
-                          <p class="w-100">各類咖啡，淺焙到深焙皆有，以滿足不同層面需求</p>
-                          <p class="w-100">再以咖啡豆、或磨成咖啡粉製成掛耳咖啡販售</p>
-                          <p class="w-100">也販賣各種咖啡相關器具、耗材等便於沖泡</p>
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2">
+                          <h3>咖啡</h3>
+                          <p>咖啡豆的產地來自巴西、印尼、哥倫比亞、牙買加等</p>
+                          <p>各類咖啡，淺焙到深焙皆有，以滿足不同層面需求</p>
+                          <p>再以咖啡豆、或磨成咖啡粉製成掛耳咖啡販售</p>
+                          <p>也販賣各種咖啡相關器具、耗材等便於沖泡</p>
                           <router-link
                             href="#"
                             class="btn btn-tea-green d-block text-rice-white ms-auto"
@@ -232,14 +224,12 @@
                   <div class="col-12">
                     <div class="container">
                       <div class="row">
-                        <div
-                          class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 d-flex flex-wrap justifu-content-center align-items-center order-2 order-md-1"
-                        >
-                          <h3 class="mb-3 w-100">茶</h3>
-                          <p class="w-100">茶葉來自台灣、日本、中國、印度、斯里蘭卡等主要產地</p>
-                          <p class="w-100">種類從綠茶、青茶、紅茶到花茶，各式茶類皆有</p>
-                          <p class="w-100">可選擇自行調配的散茶、或方便沖飲的茶包</p>
-                          <p class="w-100">另有販賣各種器具，方便您沖泡</p>
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1">
+                          <h3>茶</h3>
+                          <p>茶葉來自台灣、日本、中國、印度、斯里蘭卡等主要產地</p>
+                          <p>種類從綠茶、青茶、紅茶到花茶，各式茶類皆有</p>
+                          <p>可選擇自行調配的散茶、或方便沖飲的茶包</p>
+                          <p>另有販賣各種器具，方便您沖泡</p>
                           <router-link
                             href="#"
                             class="btn btn-tea-green d-block text-rice-white ms-auto"
