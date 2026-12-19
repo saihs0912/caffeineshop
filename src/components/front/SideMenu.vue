@@ -49,11 +49,9 @@ export default {
   },
   methods: {
     typeSelect(keyword) {
-      window.scrollTo({
-        top: 0,
-        behavior: 'smooth'
-      })
+      console.log('1')
       emitter.emit('sendTo', keyword)
+      console.log('2')
     }
   }
 }

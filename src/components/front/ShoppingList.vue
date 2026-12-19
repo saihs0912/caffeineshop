@@ -150,7 +150,9 @@ export default {
   },
   mounted() {
     emitter.on('sendTo', (keyword) => {
+      console.log('3')
       this.cateGory = keyword
+      console.log('4')
     })
     emitter.on('sendWord', (word) => {
       this.cacheSearch = word

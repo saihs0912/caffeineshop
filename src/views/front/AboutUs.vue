@@ -301,7 +301,7 @@ export default {
   },
   methods: {
     sendNum() {
-      emitter.emit('sendTo', '3')
+      emitter.emit('sendToNavbar', '3')
     }
   }
 }

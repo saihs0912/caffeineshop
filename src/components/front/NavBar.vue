@@ -203,7 +203,7 @@ export default {
     emitter.on('updateCart', () => {
       this.getCart('cart')
     })
-    emitter.on('sendTo', (data) => {
+    emitter.on('sendToNavbar', (data) => {
       this.indexChange(data)
     })
   },
