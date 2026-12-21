@@ -212,11 +212,6 @@
                                         生長於傳說中的咖啡發源地－衣索比亞，所以品種自然就是阿拉比卡，名稱由衣索比亞當地一個城鎮而來。種植於高原濕地上，提供絕佳的生長環境。
                                       </p>
                                       <p>帶有水果香氣或茶感，日曬處理法讓風味更加突出。</p>
-                                      <h3>哥倫比亞<span class="fs-6">（Colombia）</span></h3>
-                                      <p>阿拉比卡種，如同其名，產於南美洲哥倫比亞。</p>
-                                      <p>
-                                        依照種植地區及海拔，有不同的風味。但整體而言口感乾淨、平順，因此成為許多咖啡愛好者的入門選項。在不同種的沖泡方式下，可以呈現不同的味道。
-                                      </p>
                                     </div>
                                     <div
                                       class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
@@ -248,6 +243,43 @@
                                     <div
                                       class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2"
                                     >
+                                      <h3>哥倫比亞<span class="fs-6">（Colombia）</span></h3>
+                                      <p>阿拉比卡種，如同其名，產於南美洲哥倫比亞。</p>
+                                      <p>18世紀由傳教士引入，19世紀後逐漸走向商業化出口。</p>
+                                      <p>
+                                        依照種植地區及海拔，有不同的風味。但整體而言口感乾淨、平順，因此成為許多咖啡愛好者的入門選項。在不同種的沖泡方式下，可以呈現不同的味道。
+                                      </p>
+                                    </div>
+                                    <div
+                                      class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
+                                    >
+                                      <div class="p-0 m-0">
+                                        <img
+                                          src="../../assets/img/coffetea21.jpg"
+                                          alt="衣索比亞"
+                                          class="img-fluid"
+                                        />
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="container">
+                      <div class="row">
+                        <div class="col-12">
+                          <div class="container bg-white rounded-3 mb-3 shadow-sm">
+                            <div class="row">
+                              <div class="col-12">
+                                <div class="container">
+                                  <div class="row">
+                                    <div
+                                      class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1"
+                                    >
                                       <h3>巴西<span class="fs-6">（Brazil）</span></h3>
                                       <p>
                                         巴西產的阿拉比卡種，巴西是世界最大的咖啡豆生產國。以其龐大的數量及溫和且均勻的風味，佔有重要的地位。
@@ -265,7 +297,7 @@
                                       </p>
                                     </div>
                                     <div
-                                      class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
+                                      class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
                                     >
                                       <div class="p-0 m-0">
                                         <img
@@ -292,7 +324,7 @@
                                 <div class="container">
                                   <div class="row">
                                     <div
-                                      class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1"
+                                      class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2"
                                     >
                                       <h3>怎麼好像都是阿拉比卡？</h3>
                                       <p>
@@ -306,7 +338,7 @@
                                       </p>
                                     </div>
                                     <div
-                                      class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
+                                      class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
                                     >
                                       <div class="p-0 m-0">
                                         <img
@@ -333,7 +365,7 @@
                                 <div class="container">
                                   <div class="row">
                                     <div
-                                      class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-2"
+                                      class="col-lg-6 col-md-6 col-sm-12 col-12 p-4 order-2 order-md-1"
                                     >
                                       <h3>題外話，那美式咖啡是什麼？</h3>
                                       <p>
@@ -344,7 +376,7 @@
                                       </p>
                                     </div>
                                     <div
-                                      class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-1"
+                                      class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
                                     >
                                       <div class="p-0 m-0">
                                         <img
