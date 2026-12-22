@@ -14,9 +14,12 @@ export async function getAllProducts(http) {
 
 // 取得商品資訊
 export async function getProduct(http, id) {
+  console.log('取得', http, id)
   try {
     const api = `${process.env.VUE_APP_API}api/${process.env.VUE_APP_PATH}/product/${id}`
+    console.log('api', api)
     const res = await http.get(api)
+    console.log('res', res)
     return res
   } catch (err) {
     throw new Error('無法取得商品')

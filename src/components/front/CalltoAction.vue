@@ -76,7 +76,6 @@ export default {
     try {
       const products = await getAllProducts(this.$http)
       this.productList = products
-      console.log(this.productList)
     } catch (err) {
       this.$InformMessage(err, err.message)
     }

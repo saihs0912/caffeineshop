@@ -854,6 +854,7 @@
 <script>
 import BreadCrumb from '@/components/front/BreadCrumb.vue'
 import CalltoAction from '@/components/front/CalltoAction.vue'
+import { addToCart, getProduct } from '@/methods/api'
 
 export default {
   name: 'CoffeeAndTea',
@@ -876,6 +877,40 @@ export default {
     return {
       coffee: true
     }
+  },
+  methods: {
+    getProduct,
+    addToCart,
+    async fetchCtaProduct() {
+      const blueMountain = ['-ObWmANo_cgDc4', '-ObWxjKuvTC37Obhx0bb', '-Od9e3MZCivzSWa1DyrO']
+      // const mandheling = ['-ObX1YXTDV-zVCR9T6p0', '-OcjNz2GlqKbvkBIc2qh', '-Od9_XClTBqqBe0w0RKO']
+      // const colombia = ['-OcjFqGeboXrIydvhP2f']
+      // const brazil = ['-OcixgEpXHW3h-bwVCyz', '-Od9fUDe8SjweNJG_hWh']
+      // const americano = ['-O_R5KeJCVDR2US5cAnM']
+      // const greenTea = ['-OcZrPil5KlXI235BzAU', '-OcZw4elmQ64tfJ0jYQF']
+      // const oolongTea = ['-O_pDjbd9dlW6bgtcWQ8', '-Od875URojJm6L-m8Tr8']
+      // const blackTea = ['-Od83L_ATEAeJWwmkkAe', '-OZsC6vkQYyUnJr11gYH', '-OcZcsyesrEOYKafv0Iq']
+      const products = [
+        ...blueMountain
+        // ...mandheling,
+        // ...colombia,
+        // ...brazil,
+        // ...americano,
+        // ...greenTea,
+        // ...oolongTea,
+        // ...blackTea
+      ]
+      try {
+        const request = products.map((id) => getProduct(this.$http, id))
+        const respons = await Promise.all(request)
+        console.log('回傳結果', respons)
+      } catch (err) {
+        throw new Error('無法取得商品')
+      }
+    }
+  },
+  mounted() {
+    this.fetchCtaProduct()
   }
 }
 </script>
