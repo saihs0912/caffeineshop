@@ -138,7 +138,6 @@
                                       <p>
                                         因價格的緣故，也充斥著假貨，只有牙買加官方認證的才是真正的藍山咖啡豆！
                                       </p>
-                                      <callto-action />
                                     </div>
                                     <div
                                       class="col-lg-6 col-md-6 col-sm-12 col-12 text-center p-4 order-1 order-md-2"
@@ -151,6 +150,7 @@
                                         />
                                       </div>
                                     </div>
+                                    <callto-action ctaFrom="c1" />
                                   </div>
                                 </div>
                               </div>
@@ -188,6 +188,7 @@
                                         />
                                       </div>
                                     </div>
+                                    <callto-action ctaFrom="c2" />
                                   </div>
                                 </div>
                               </div>
@@ -224,6 +225,7 @@
                                         />
                                       </div>
                                     </div>
+                                    <callto-action ctaFrom="c3" />
                                   </div>
                                 </div>
                               </div>
@@ -261,6 +263,7 @@
                                         />
                                       </div>
                                     </div>
+                                    <callto-action ctaFrom="c4" />
                                   </div>
                                 </div>
                               </div>
@@ -307,6 +310,7 @@
                                         />
                                       </div>
                                     </div>
+                                    <callto-action ctaFrom="c5" />
                                   </div>
                                 </div>
                               </div>
@@ -386,6 +390,7 @@
                                         />
                                       </div>
                                     </div>
+                                    <callto-action ctaFrom="c6" />
                                   </div>
                                 </div>
                               </div>
@@ -547,6 +552,7 @@
                                         />
                                       </div>
                                     </div>
+                                    <callto-action ctaFrom="t1" />
                                   </div>
                                 </div>
                               </div>
@@ -591,6 +597,7 @@
                                         />
                                       </div>
                                     </div>
+                                    <callto-action ctaFrom="t2" />
                                   </div>
                                 </div>
                               </div>
@@ -634,6 +641,7 @@
                                         />
                                       </div>
                                     </div>
+                                    <callto-action ctaFrom="t3" />
                                   </div>
                                 </div>
                               </div>
@@ -686,6 +694,7 @@
                                         />
                                       </div>
                                     </div>
+                                    <callto-action ctaFrom="t4" />
                                   </div>
                                 </div>
                               </div>
@@ -772,6 +781,7 @@
                                             />
                                           </div>
                                         </div>
+                                        <callto-action ctaFrom="t5" />
                                       </div>
                                     </div>
                                   </div>
@@ -821,6 +831,7 @@
                                         />
                                       </div>
                                     </div>
+                                    <callto-action ctaFrom="t6" />
                                   </div>
                                 </div>
                               </div>
