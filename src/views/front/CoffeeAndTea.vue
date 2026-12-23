@@ -150,7 +150,7 @@
                                         />
                                       </div>
                                     </div>
-                                    <callto-action ctaFrom="c1" />
+                                    <callto-action :ctaFrom="blueMountain" />
                                   </div>
                                 </div>
                               </div>
@@ -854,7 +854,7 @@
 <script>
 import BreadCrumb from '@/components/front/BreadCrumb.vue'
 import CalltoAction from '@/components/front/CalltoAction.vue'
-import { addToCart, getProduct } from '@/methods/api'
+import { addToCart, getAllProducts } from '@/methods/api'
 
 export default {
   name: 'CoffeeAndTea',
@@ -875,38 +875,35 @@ export default {
   },
   data() {
     return {
-      coffee: true
+      coffee: true,
+      allProducts: ''
     }
   },
   methods: {
-    getProduct,
+    getAllProducts,
     addToCart,
     async fetchCtaProduct() {
-      const blueMountain = ['-ObWmANo_cgDc4', '-ObWxjKuvTC37Obhx0bb', '-Od9e3MZCivzSWa1DyrO']
-      // const mandheling = ['-ObX1YXTDV-zVCR9T6p0', '-OcjNz2GlqKbvkBIc2qh', '-Od9_XClTBqqBe0w0RKO']
-      // const colombia = ['-OcjFqGeboXrIydvhP2f']
-      // const brazil = ['-OcixgEpXHW3h-bwVCyz', '-Od9fUDe8SjweNJG_hWh']
-      // const americano = ['-O_R5KeJCVDR2US5cAnM']
-      // const greenTea = ['-OcZrPil5KlXI235BzAU', '-OcZw4elmQ64tfJ0jYQF']
-      // const oolongTea = ['-O_pDjbd9dlW6bgtcWQ8', '-Od875URojJm6L-m8Tr8']
-      // const blackTea = ['-Od83L_ATEAeJWwmkkAe', '-OZsC6vkQYyUnJr11gYH', '-OcZcsyesrEOYKafv0Iq']
-      const products = [
-        ...blueMountain
-        // ...mandheling,
-        // ...colombia,
-        // ...brazil,
-        // ...americano,
-        // ...greenTea,
-        // ...oolongTea,
-        // ...blackTea
-      ]
-      try {
-        const request = products.map((id) => getProduct(this.$http, id))
-        const respons = await Promise.all(request)
-        console.log('回傳結果', respons)
-      } catch (err) {
-        throw new Error('無法取得商品')
-      }
+      const res = await this.getAllProducts(this.$http)
+      this.allProducts = res
+      console.log(this.allProducts)
+      const blueMountainS = res.filter((product) => product.title.includes('藍山'))
+      const mandhelingS = res.filter((product) => product.title.includes('曼特寧'))
+      const colombiaS = res.filter((product) => product.title.includes('哥倫比亞'))
+      const brazilS = res.filter((product) => product.title.includes('巴西'))
+      const americanoS = res.filter((product) => product.title.includes('美式'))
+      const greenTeaS = res.filter(
+        (product) =>
+          product.title.includes('綠茶') ||
+          product.title.includes('抹茶') ||
+          product.title.includes('煎茶')
+      )
+      console.log(blueMountainS, mandhelingS, colombiaS, brazilS, americanoS, greenTeaS)
+    }
+  },
+  computed: {
+    blueMountain() {
+      if (this.allProducts !== '')
+        return this.allProducts.filter((product) => product.title.includes('藍山'))
     }
   },
   mounted() {

@@ -81,7 +81,7 @@ export default {
     }
   },
   mounted() {
-    console.log(this.ctaFrom.includes('c'))
+    console.log(this.ctaFrom)
   }
 }
 </script>
