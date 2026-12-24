@@ -25,7 +25,7 @@
             <div class="col-12 pt-5 pb-2">
               <div class="container">
                 <div class="row">
-                  <div v-if="coffee" class="col-12">
+                  <div v-show="coffee" class="col-12">
                     <div class="container hr-top-coffee">
                       <div class="row">
                         <div class="col-12">
@@ -400,7 +400,7 @@
                       </div>
                     </div>
                   </div>
-                  <div v-else class="col-12">
+                  <div v-show="!coffee" class="col-12">
                     <div class="container hr-top-tea">
                       <div class="row">
                         <div class="col-12">
@@ -885,19 +885,18 @@ export default {
     async fetchCtaProduct() {
       const res = await this.getAllProducts(this.$http)
       this.allProducts = res
-      console.log(this.allProducts)
-      const blueMountainS = res.filter((product) => product.title.includes('藍山'))
-      const mandhelingS = res.filter((product) => product.title.includes('曼特寧'))
-      const colombiaS = res.filter((product) => product.title.includes('哥倫比亞'))
-      const brazilS = res.filter((product) => product.title.includes('巴西'))
-      const americanoS = res.filter((product) => product.title.includes('美式'))
-      const greenTeaS = res.filter(
-        (product) =>
-          product.title.includes('綠茶') ||
-          product.title.includes('抹茶') ||
-          product.title.includes('煎茶')
-      )
-      console.log(blueMountainS, mandhelingS, colombiaS, brazilS, americanoS, greenTeaS)
+      // const blueMountainS = res.filter((product) => product.title.includes('藍山'))
+      // const mandhelingS = res.filter((product) => product.title.includes('曼特寧'))
+      // const colombiaS = res.filter((product) => product.title.includes('哥倫比亞'))
+      // const brazilS = res.filter((product) => product.title.includes('巴西'))
+      // const americanoS = res.filter((product) => product.title.includes('美式'))
+      // const greenTeaS = res.filter(
+      //   (product) =>
+      //     product.title.includes('綠茶') ||
+      //     product.title.includes('抹茶') ||
+      //     product.title.includes('煎茶')
+      // )
+      // console.log(blueMountainS, mandhelingS, colombiaS, brazilS, americanoS, greenTeaS)
     }
   },
   computed: {

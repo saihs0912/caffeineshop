@@ -1,7 +1,7 @@
 <template>
   <div class="col-lg-12 col-md-12 col-sm-12 col-12 order-3 order-md-3 p-4 d-flex">
-    <div class="card" style="width: 18rem" v-for="(item, i) in productList" :key="i">
-      <!-- <img src="..." class="card-img-top" alt="..." /> -->
+    <div class="card" style="width: 18rem" v-for="(item, i) in ctaFrom.slice(0, 3)" :key="item.id">
+      <img :src="ctaFrom[i].imageUrl" class="card-img-top" alt="..." />
       <div class="card-body">
         <p class="card-text">
           {{ (i, item.title) }}
@@ -70,12 +70,6 @@ export default {
   methods: {
     getAllProducts,
     addToCart
-  },
-  watch: {
-    ctaFrom(newVal, oldVal) {
-      console.log(newVal, oldVal)
-      if (newVal !== oldVal && oldVal !== '') this.productList = newVal.slice(0, 3)
-    }
   }
 }
 </script>
