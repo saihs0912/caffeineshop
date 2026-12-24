@@ -188,7 +188,7 @@
                                         />
                                       </div>
                                     </div>
-                                    <callto-action ctaFrom="c2" />
+                                    <callto-action :ctaFrom="mandheling" />
                                   </div>
                                 </div>
                               </div>
@@ -263,7 +263,7 @@
                                         />
                                       </div>
                                     </div>
-                                    <callto-action ctaFrom="c4" />
+                                    <callto-action :ctaFrom="colombia" />
                                   </div>
                                 </div>
                               </div>
@@ -552,7 +552,7 @@
                                         />
                                       </div>
                                     </div>
-                                    <callto-action ctaFrom="t1" />
+                                    <callto-action :ctaFrom="greenTea" />
                                   </div>
                                 </div>
                               </div>
@@ -781,7 +781,7 @@
                                             />
                                           </div>
                                         </div>
-                                        <callto-action ctaFrom="t5" />
+                                        <callto-action :ctaFrom="blackTea" />
                                       </div>
                                     </div>
                                   </div>
@@ -876,7 +876,7 @@ export default {
   data() {
     return {
       coffee: true,
-      allProducts: ''
+      allProducts: []
     }
   },
   methods: {
@@ -902,8 +902,24 @@ export default {
   },
   computed: {
     blueMountain() {
-      if (this.allProducts !== '')
-        return this.allProducts.filter((product) => product.title.includes('藍山'))
+      return this.allProducts.filter((product) => product.title.includes('藍山'))
+    },
+    mandheling() {
+      return this.allProducts.filter((product) => product.title.includes('曼特寧'))
+    },
+    colombia() {
+      return this.allProducts.filter((product) => product.title.includes('哥倫比亞'))
+    },
+    greenTea() {
+      return this.allProducts.filter(
+        (product) =>
+          product.title.includes('綠茶') ||
+          product.title.includes('煎茶') ||
+          product.title.includes('抹茶')
+      )
+    },
+    blackTea() {
+      return this.allProducts.filter((product) => product.title.includes('紅茶'))
     }
   },
   mounted() {

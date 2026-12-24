@@ -1,11 +1,10 @@
 <template>
-  <div class="col-lg-12 col-md-12 col-sm-12 col-12 order-3 order-md-3 p-4">
-    <div class="card" style="width: 18rem">
+  <div class="col-lg-12 col-md-12 col-sm-12 col-12 order-3 order-md-3 p-4 d-flex">
+    <div class="card" style="width: 18rem" v-for="(item, i) in productList" :key="i">
       <!-- <img src="..." class="card-img-top" alt="..." /> -->
       <div class="card-body">
         <p class="card-text">
-          Some quick example text to build on the card title and make up the bulk of the card's
-          content.
+          {{ (i, item.title) }}
         </p>
       </div>
     </div>
@@ -72,16 +71,11 @@ export default {
     getAllProducts,
     addToCart
   },
-  async created() {
-    try {
-      const products = await getAllProducts(this.$http)
-      this.productList = products
-    } catch (err) {
-      this.$InformMessage(err, err.message)
+  watch: {
+    ctaFrom(newVal, oldVal) {
+      console.log(newVal, oldVal)
+      if (newVal !== oldVal && oldVal !== '') this.productList = newVal.slice(0, 3)
     }
-  },
-  mounted() {
-    console.log(this.ctaFrom)
   }
 }
 </script>
