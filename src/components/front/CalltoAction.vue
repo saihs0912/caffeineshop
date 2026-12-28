@@ -1,9 +1,11 @@
 <template>
-  <div class="col-lg-12 col-md-12 col-sm-12 col-12 order-3 order-md-3 p-4 d-flex">
-    <div class="card" style="width: 18rem" v-for="(item, i) in ctaFrom.slice(0, 3)" :key="item.id">
+  <div
+    class="col-lg-12 col-md-12 col-sm-12 col-12 order-3 order-md-3 p-4 d-flex justify-content-center flex-lg-nowrap flex-md-nowrap flex-sm-wrap flex-wrap"
+  >
+    <div class="card cta-box" v-for="(item, i) in ctaFrom.slice(0, 3)" :key="item.id">
       <img :src="ctaFrom[i].imageUrl" class="card-img-top" alt="..." />
       <div class="card-body">
-        <p class="card-text">
+        <p class="card-text text-center">
           {{ (i, item.title) }}
         </p>
       </div>
@@ -73,3 +75,20 @@ export default {
   }
 }
 </script>
+
+<style>
+.cta-box {
+  width: 25%;
+  margin: 10px 5px;
+}
+@media (max-width: 991px) {
+  .cta-box {
+    width: calc(100% / 3);
+  }
+}
+@media (max-width: 767px) {
+  .cta-box {
+    width: calc(50% - 10px);
+  }
+}
+</style>
