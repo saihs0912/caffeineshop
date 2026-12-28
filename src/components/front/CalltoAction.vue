@@ -1,13 +1,22 @@
 <template>
   <div
-    class="col-lg-12 col-md-12 col-sm-12 col-12 order-3 order-md-3 p-4 d-flex justify-content-center flex-lg-nowrap flex-md-nowrap flex-sm-wrap flex-wrap"
+    class="col-lg-12 col-md-12 col-sm-12 col-12 order-3 order-md-3 p-4 d-flex justify-content-center flex-lg-nowrap flex-md-wrap flex-sm-wrap flex-wrap"
   >
     <div class="card cta-box" v-for="(item, i) in ctaFrom.slice(0, 3)" :key="item.id">
       <img :src="ctaFrom[i].imageUrl" class="card-img-top" alt="..." />
       <div class="card-body">
-        <p class="card-text text-center">
+        <p class="card-text text-center fw-bold">
           {{ (i, item.title) }}
         </p>
+      </div>
+      <div class="card-footer p-0 border-0 overflow-hidden">
+        <button
+          type="button"
+          class="btn btn-tea-green text-rice-white d-block w-100 rounded-0 py-2"
+        >
+          <i class="bi bi-cart-fill"></i>
+          加入購物車
+        </button>
       </div>
     </div>
   </div>
@@ -78,17 +87,30 @@ export default {
 
 <style>
 .cta-box {
-  width: 25%;
+  width: calc(100% / 3);
   margin: 10px 5px;
 }
-@media (max-width: 991px) {
+.cta-box:first-child {
+  margin-left: 0 !important;
+}
+.cta-box:last-child {
+  margin-right: 0 !important;
+}
+@media (991px <= width <= 768px) {
   .cta-box {
-    width: calc(100% / 3);
+    width: calc(50% - 5px);
+  }
+  .cta-box:nth-child(odd) {
+    margin: 10px 5px 10px 0 !important;
+  }
+  .cta-box:nth-child(even) {
+    margin: 10px 0 10px 5px !important;
   }
 }
-@media (max-width: 767px) {
+@media (width < 768px) {
   .cta-box {
-    width: calc(50% - 10px);
+    width: 100%;
+    margin: 10px 0 !important;
   }
 }
 </style>
