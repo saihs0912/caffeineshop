@@ -1,22 +1,29 @@
 <template>
-  <div
-    class="col-lg-12 col-md-12 col-sm-12 col-12 order-3 order-md-3 p-4 d-flex justify-content-center flex-lg-nowrap flex-md-wrap flex-sm-wrap flex-wrap"
-  >
-    <div class="card cta-box" v-for="(item, i) in ctaFrom.slice(0, 3)" :key="item.id">
-      <img :src="ctaFrom[i].imageUrl" class="card-img-top" alt="..." />
-      <div class="card-body">
-        <p class="card-text text-center fw-bold">
-          {{ (i, item.title) }}
-        </p>
+  <div class="col-lg-12 col-md-12 col-sm-12 col-12 order-3 order-md-3 p-4">
+    <div class="border-top pt-4">
+      <div class="d-flex justify-content-between">
+        <h4>精選推薦</h4>
+        <a href="#">查看更多 <i class="bi bi-arrow-right-short"></i></a>
       </div>
-      <div class="card-footer p-0 border-0 overflow-hidden">
-        <button
-          type="button"
-          class="btn btn-tea-green text-rice-white d-block w-100 rounded-0 py-2"
-        >
-          <i class="bi bi-cart-fill"></i>
-          加入購物車
-        </button>
+      <div class="d-flex justify-content-center flex-lg-nowrap flex-md-wrap flex-sm-wrap flex-wrap">
+        <div class="card cta-box" v-for="(item, i) in ctaFrom.slice(0, 3)" :key="item.id">
+          <img :src="ctaFrom[i].imageUrl" class="card-img-top" :alt="ctaFrom[i].title" />
+          <div class="card-body d-flex flex-column justify-content-between">
+            <p class="card-text text-center fw-bold">
+              {{ (i, item.title) }}
+            </p>
+            <p class="card-text text-center fw-bold text-danger fs-4">{{ (i, item.price) }} 元</p>
+          </div>
+          <div class="card-footer p-0 border-0 overflow-hidden">
+            <button
+              type="button"
+              class="btn btn-tea-green text-rice-white d-block w-100 rounded-0 py-2"
+            >
+              <i class="bi bi-cart-fill"></i>
+              加入購物車
+            </button>
+          </div>
+        </div>
       </div>
     </div>
   </div>
