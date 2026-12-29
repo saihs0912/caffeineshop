@@ -2,27 +2,36 @@
   <div class="col-lg-12 col-md-12 col-sm-12 col-12 order-3 order-md-3 p-4">
     <div class="border-top pt-4">
       <div class="d-flex justify-content-between">
-        <h4>精選推薦</h4>
-        <a href="#">查看更多 <i class="bi bi-arrow-right-short"></i></a>
+        <h4><i class="bi bi-stars text-warning"></i> 精選推薦</h4>
+        <a href="#" class="no-underline text-tea-green" style="font-size: 0.9rem"
+          >查看更多商品 <i class="bi bi-arrow-right-short"></i
+        ></a>
       </div>
       <div class="d-flex justify-content-center flex-lg-nowrap flex-md-wrap flex-sm-wrap flex-wrap">
         <div class="card cta-box" v-for="(item, i) in ctaFrom.slice(0, 3)" :key="item.id">
-          <img :src="ctaFrom[i].imageUrl" class="card-img-top" :alt="ctaFrom[i].title" />
-          <div class="card-body d-flex flex-column justify-content-between">
-            <p class="card-text text-center fw-bold">
-              {{ (i, item.title) }}
-            </p>
-            <p class="card-text text-center fw-bold text-danger fs-4">{{ (i, item.price) }} 元</p>
-          </div>
-          <div class="card-footer p-0 border-0 overflow-hidden">
-            <button
-              type="button"
-              class="btn btn-tea-green text-rice-white d-block w-100 rounded-0 py-2"
-            >
-              <i class="bi bi-cart-fill"></i>
-              加入購物車
-            </button>
-          </div>
+          <router-link
+            v-if="typeof item.id !== 'undefined'"
+            class="no-underline"
+            style="display: contents"
+            :to="{ name: 'product', params: { productId: item.id } }"
+          >
+            <img :src="ctaFrom[i].imageUrl" class="card-img-top" :alt="ctaFrom[i].title" />
+            <div class="card-body d-flex flex-column justify-content-between">
+              <p class="card-text text-center fw-bold text-body">
+                {{ (i, item.title) }}
+              </p>
+              <p class="card-text text-center fw-bold text-danger fs-4">{{ (i, item.price) }} 元</p>
+            </div>
+            <div class="card-footer p-0 border-0 overflow-hidden">
+              <button
+                type="button"
+                class="btn btn-tea-green text-rice-white d-block w-100 rounded-0 py-2"
+              >
+                <i class="bi bi-cart-fill"></i>
+                加入購物車
+              </button>
+            </div>
+          </router-link>
         </div>
       </div>
     </div>
@@ -96,6 +105,11 @@ export default {
 .cta-box {
   width: calc(100% / 3);
   margin: 10px 5px;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  transition: ease 0.5s;
+}
+.cta-box:hover {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
 }
 .cta-box:first-child {
   margin-left: 0 !important;
