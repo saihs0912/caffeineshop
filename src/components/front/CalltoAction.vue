@@ -24,7 +24,9 @@
             </div>
             <div class="card-footer p-0 border-0 overflow-hidden">
               <button
+                :disabled="item.id === status.loadingItem"
                 type="button"
+                @click="addToCart($http, item.id, 1, 'caffeine', i)"
                 class="btn btn-tea-green text-rice-white d-block w-100 rounded-0 py-2"
               >
                 <i class="bi bi-cart-fill"></i>
@@ -45,52 +47,9 @@ export default {
   name: 'CalltoAction',
   data() {
     return {
-      productList: [],
-      ctaCoffee: [
-        {
-          藍山咖啡豆: '-ObWmANo_cgDc4z7PBOs',
-          藍山No1: '-ObWxjKuvTC37Obhx0bb',
-          濾掛式藍山咖啡: '-Od9e3MZCivzSWa1DyrO'
-        },
-        {
-          曼特寧咖啡豆: '-ObX1YXTDV-zVCR9T6p0',
-          '淺烘焙 濾掛式曼特寧咖啡': '-OcjNz2GlqKbvkBIc2qh',
-          藍山曼特寧咖啡豆禮盒: '-Od9_XClTBqqBe0w0RKO'
-        },
-        {
-          耶加雪菲: ''
-        },
-        {
-          哥倫比亞咖啡豆: '-OcjFqGeboXrIydvhP2f'
-        },
-        {
-          巴西咖啡豆: '-OcixgEpXHW3h-bwVCyz',
-          濾掛式巴西咖啡: '-Od9fUDe8SjweNJG_hWh'
-        },
-        {
-          美式綜合咖啡豆: '-O_R5KeJCVDR2US5cAnM'
-        }
-      ],
-      ctaTea: [
-        {
-          日本靜岡煎茶: '-OcZrPil5KlXI235BzAU',
-          玄米茶: '-OcZw4elmQ64tfJ0jYQF'
-        },
-        { 白茶: '' },
-        { 黃茶: '' },
-        {
-          茗品烏龍茶: '-O_pDjbd9dlW6bgtcWQ8',
-          高山烏龍茶包: '-Od875URojJm6L-m8Tr8'
-        },
-        {
-          台茶18號紅玉: '-Od83L_ATEAeJWwmkkAe',
-          和紅茶: '-OZsC6vkQYyUnJr11gYH',
-          錫蘭紅茶: '-OciTjJTTYWyzde7_Pn3',
-          大吉嶺紅茶: '-OcZcsyesrEOYKafv0Iq'
-        },
-        { 普洱茶: '' },
-        { 花茶: '' }
-      ]
+      status: {
+        loadingItem: ''
+      }
     }
   },
   props: ['ctaFrom'],
