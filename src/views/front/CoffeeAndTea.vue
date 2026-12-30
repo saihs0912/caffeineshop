@@ -225,7 +225,7 @@
                                         />
                                       </div>
                                     </div>
-                                    <callto-action ctaFrom="c3" />
+                                    <callto-action :ctaFrom="yirgacheffe" />
                                   </div>
                                 </div>
                               </div>
@@ -391,165 +391,6 @@
                                       </div>
                                     </div>
                                     <callto-action :ctaFrom="americano" />
-                                    <div class="col-12">
-                                      <!-- 區塊標題與分隔線 -->
-                                      <div class="mt-5 pt-4 border-top">
-                                        <div
-                                          class="d-flex justify-content-between align-items-center mb-4"
-                                        >
-                                          <h5 class="fw-bold mb-0" style="color: #3e3a39">
-                                            🍃 推薦精選綠茶商品
-                                          </h5>
-                                          <a
-                                            href="#"
-                                            class="text-decoration-none small fw-bold"
-                                            style="color: #4a5d4e"
-                                            >查看更多綠茶 ➔</a
-                                          >
-                                        </div>
-
-                                        <!-- 一排三個的響應式網格 (桌電一排3個、平板一排2個、手機一排1個) -->
-                                        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-                                          <!-- ================= 商品卡片 1 ================= -->
-                                          <div class="col">
-                                            <div
-                                              class="card h-100 border product-cta-card overflow-hidden"
-                                            >
-                                              <!-- 1. 上半部：商品照片 (加上微幅放大特效容器) -->
-                                              <div
-                                                class="overflow-hidden position-relative"
-                                                style="height: 200px"
-                                              >
-                                                <img
-                                                  src="product-biluochun.jpg"
-                                                  class="w-100 h-100 object-fit-cover product-img"
-                                                  alt="三峽特級碧螺春"
-                                                />
-                                                <!-- 可選配：左上角產地小標籤 -->
-                                                <span
-                                                  class="badge bg-dark bg-opacity-75 position-absolute top-0 start-0 m-2 fw-normal"
-                                                  >台灣三峽</span
-                                                >
-                                              </div>
-
-                                              <!-- 2. 中間：商品名與價格 -->
-                                              <div
-                                                class="card-body text-center d-flex flex-column justify-content-center py-3"
-                                              >
-                                                <h6 class="card-title fw-bold mb-1 text-dark">
-                                                  三峽特級碧螺春（150g）
-                                                </h6>
-                                                <p class="text-muted small mb-2">
-                                                  清香嫩豆韻 · 鮮爽回甘
-                                                </p>
-                                                <div class="fw-bold fs-5" style="color: #6f4e37">
-                                                  NT$ 480
-                                                </div>
-                                              </div>
-
-                                              <!-- 3. 下半部：滿版加入購物車按鈕 -->
-                                              <div class="card-footer p-0 border-0 bg-transparent">
-                                                <button
-                                                  type="button"
-                                                  class="btn w-100 py-2 rounded-0 fw-bold text-white cart-cta-btn"
-                                                  style="background-color: #4a5d4e"
-                                                >
-                                                  🛒 加入購物車
-                                                </button>
-                                              </div>
-                                            </div>
-                                          </div>
-
-                                          <!-- ================= 商品卡片 2 ================= -->
-                                          <div class="col">
-                                            <div
-                                              class="card h-100 border product-cta-card overflow-hidden"
-                                            >
-                                              <div
-                                                class="overflow-hidden position-relative"
-                                                style="height: 200px"
-                                              >
-                                                <img
-                                                  src="product-longjing.jpg"
-                                                  class="w-100 h-100 object-fit-cover product-img"
-                                                  alt="手炒龍井綠茶"
-                                                />
-                                                <span
-                                                  class="badge bg-dark bg-opacity-75 position-absolute top-0 start-0 m-2 fw-normal"
-                                                  >台灣三峽</span
-                                                >
-                                              </div>
-                                              <div
-                                                class="card-body text-center d-flex flex-column justify-content-center py-3"
-                                              >
-                                                <h6 class="card-title fw-bold mb-1 text-dark">
-                                                  手炒明前龍井茶（150g）
-                                                </h6>
-                                                <p class="text-muted small mb-2">
-                                                  栗香濃郁 · 茶湯清澈
-                                                </p>
-                                                <div class="fw-bold fs-5" style="color: #6f4e37">
-                                                  NT$ 550
-                                                </div>
-                                              </div>
-                                              <div class="card-footer p-0 border-0 bg-transparent">
-                                                <button
-                                                  type="button"
-                                                  class="btn w-100 py-2 rounded-0 fw-bold text-white cart-cta-btn"
-                                                  style="background-color: #4a5d4e"
-                                                >
-                                                  🛒 加入購物車
-                                                </button>
-                                              </div>
-                                            </div>
-                                          </div>
-
-                                          <!-- ================= 商品卡片 3 ================= -->
-                                          <div class="col">
-                                            <div
-                                              class="card h-100 border product-cta-card overflow-hidden"
-                                            >
-                                              <div
-                                                class="overflow-hidden position-relative"
-                                                style="height: 200px"
-                                              >
-                                                <img
-                                                  src="product-matcha.jpg"
-                                                  class="w-100 h-100 object-fit-cover product-img"
-                                                  alt="宇治一番茶抹茶粉"
-                                                />
-                                                <span
-                                                  class="badge bg-dark bg-opacity-75 position-absolute top-0 start-0 m-2 fw-normal"
-                                                  >日本京都</span
-                                                >
-                                              </div>
-                                              <div
-                                                class="card-body text-center d-flex flex-column justify-content-center py-3"
-                                              >
-                                                <h6 class="card-title fw-bold mb-1 text-dark">
-                                                  宇治一番茶抹茶粉（50g）
-                                                </h6>
-                                                <p class="text-muted small mb-2">
-                                                  石臼慢磨 · 濃郁海苔香
-                                                </p>
-                                                <div class="fw-bold fs-5" style="color: #6f4e37">
-                                                  NT$ 620
-                                                </div>
-                                              </div>
-                                              <div class="card-footer p-0 border-0 bg-transparent">
-                                                <button
-                                                  type="button"
-                                                  class="btn w-100 py-2 rounded-0 fw-bold text-white cart-cta-btn"
-                                                  style="background-color: #4a5d4e"
-                                                >
-                                                  🛒 加入購物車
-                                                </button>
-                                              </div>
-                                            </div>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
                                   </div>
                                 </div>
                               </div>
@@ -853,7 +694,7 @@
                                         />
                                       </div>
                                     </div>
-                                    <callto-action ctaFrom="t4" />
+                                    <callto-action :ctaFrom="oolongTea" />
                                   </div>
                                 </div>
                               </div>
@@ -1044,18 +885,6 @@ export default {
     async fetchCtaProduct() {
       const res = await this.getAllProducts(this.$http)
       this.allProducts = res
-      // const blueMountainS = res.filter((product) => product.title.includes('藍山'))
-      // const mandhelingS = res.filter((product) => product.title.includes('曼特寧'))
-      // const colombiaS = res.filter((product) => product.title.includes('哥倫比亞'))
-      // const brazilS = res.filter((product) => product.title.includes('巴西'))
-      // const americanoS = res.filter((product) => product.title.includes('美式'))
-      // const greenTeaS = res.filter(
-      //   (product) =>
-      //     product.title.includes('綠茶') ||
-      //     product.title.includes('抹茶') ||
-      //     product.title.includes('煎茶')
-      // )
-      // console.log(blueMountainS, mandhelingS, colombiaS, brazilS, americanoS, greenTeaS)
     }
   },
   computed: {
@@ -1064,6 +893,9 @@ export default {
     },
     mandheling() {
       return this.allProducts.filter((product) => product.title.includes('曼特寧'))
+    },
+    yirgacheffe() {
+      return this.allProducts.filter((product) => product.title.includes('耶加雪菲'))
     },
     colombia() {
       return this.allProducts.filter((product) => product.title.includes('哥倫比亞'))
@@ -1081,6 +913,9 @@ export default {
           product.title.includes('煎茶') ||
           product.title.includes('抹茶')
       )
+    },
+    oolongTea() {
+      return this.allProducts.filter((product) => product.title.includes('烏龍茶'))
     },
     blackTea() {
       return this.allProducts.filter((product) => product.title.includes('紅茶'))
@@ -1231,31 +1066,5 @@ export default {
     width: 26px;
     height: 26px;
   }
-}
-
-/* 卡片懸停質感微調 */
-.product-cta-card {
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease;
-  border-color: #eae6e1 !important;
-}
-.product-cta-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-}
-/* 圖片微幅放大動畫 */
-.product-img {
-  transition: transform 0.4s ease;
-}
-.product-cta-card:hover .product-img {
-  transform: scale(1.06);
-}
-/* 按鈕懸停變深 */
-.cart-cta-btn {
-  transition: background-color 0.2s ease;
-}
-.cart-cta-btn:hover {
-  background-color: #36463a !important;
 }
 </style>

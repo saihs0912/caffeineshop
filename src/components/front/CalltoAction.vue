@@ -3,13 +3,18 @@
     <div class="border-top pt-4">
       <div class="d-flex justify-content-between">
         <h4><i class="bi bi-stars text-warning"></i> 精選推薦</h4>
-        <a href="#" class="no-underline text-tea-green" style="font-size: 0.9rem"
+        <router-link
+          to="/shopping"
+          @click.prevent="sendNum"
+          class="no-underline text-tea-green"
+          style="font-size: 0.9rem"
           >查看更多商品 <i class="bi bi-arrow-right-short"></i
-        ></a>
+        ></router-link>
       </div>
       <div class="d-flex justify-content-center flex-lg-nowrap flex-md-wrap flex-sm-wrap flex-wrap">
         <div class="card cta-box" v-for="(item, i) in ctaFrom.slice(0, 3)" :key="item.id">
           <router-link
+            @click="resetNabarIndex"
             v-if="typeof item.id !== 'undefined'"
             class="no-underline"
             style="display: contents"
@@ -41,6 +46,7 @@
 </template>
 
 <script>
+import emitter from '@/methods/emitter'
 import { addToCart, getAllProducts } from '@/methods/api'
 
 export default {
@@ -55,7 +61,13 @@ export default {
   props: ['ctaFrom'],
   methods: {
     getAllProducts,
-    addToCart
+    addToCart,
+    sendNum() {
+      emitter.emit('sendToNavbar', '3')
+    },
+    resetNabarIndex() {
+      emitter.emit('resetIndex')
+    }
   }
 }
 </script>
@@ -63,7 +75,7 @@ export default {
 <style>
 .cta-box {
   width: calc(100% / 3);
-  margin: 10px 5px;
+  margin: 10px 5px 0 5px;
   box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
   transition: ease 0.5s;
 }

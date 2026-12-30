@@ -140,15 +140,18 @@ export default {
   methods: {
     getCart,
     navbarHide(go) {
-      const underline = this.$refs.underline
       if (this.widthSwitch === true && this.navOpen === true) {
         this.$refs.navbar.click()
         this.navOpen = false
       }
       if (go === true) {
-        this.activeIndex = null
-        underline.style.width = 0
+        this.resetIndex()
       }
+    },
+    resetIndex() {
+      const underline = this.$refs.underline
+      this.activeIndex = null
+      underline.style.width = 0
     },
     mouseEnter(i) {
       const el = event.target
@@ -206,6 +209,7 @@ export default {
     emitter.on('sendToNavbar', (data) => {
       this.indexChange(data)
     })
+    emitter.on('resetIndex', () => this.resetIndex())
   },
   mounted() {
     if (this.activeIndex == null && this.$route.fullPath.includes('shopping')) this.indexChange(3)
