@@ -1,7 +1,7 @@
 import emitter from './emitter'
 
 export default function (res, title = '更新') {
-  if (res.data.success) {
+  if (res.data.success === true) {
     emitter.emit('push-message', {
       style: 'success',
       title: `${title}成功`

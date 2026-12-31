@@ -248,11 +248,11 @@ export async function adminUpdateProduct(item) {
   }
   try {
     const res = await this.$http[httpMethod](api, { data: this.tempProduct })
-    if (res.data.success) {
+    if (res.data.success === true) {
       httpMethod === 'post'
         ? this.$InformMessage(res, '商品新增')
         : this.$InformMessage(res, '商品更新')
-      this.getProducts(this.pagination.current_page)
+      this.adminGetProducts(this.pagination.current_page)
     }
     this.$refs.productModal.hideModal()
   } catch (err) {
