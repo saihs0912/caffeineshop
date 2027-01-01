@@ -831,7 +831,7 @@
                                         />
                                       </div>
                                     </div>
-                                    <callto-action ctaFrom="t6" />
+                                    <callto-action :ctaFrom="puerTea" />
                                   </div>
                                 </div>
                               </div>
@@ -922,6 +922,9 @@ export default {
     },
     blackTea() {
       return this.allProducts.filter((product) => product.title.includes('紅茶'))
+    },
+    puerTea() {
+      return this.allProducts.filter((product) => product.title.includes('普洱茶'))
     }
   },
   mounted() {

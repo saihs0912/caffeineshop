@@ -4,12 +4,9 @@
       <div class="col-12">
         <bread-crumb :title="this.product.title" :category="this.product.category" />
       </div>
-      <div class="col-lg-9 col-md-8 col-sm-12 col-xs-12 py-3">
+      <div class="col-12 py-3">
         <div class="container ps-0">
           <div class="row">
-            <div class="col-12 pb-3">
-              <h2>{{ product.title }}</h2>
-            </div>
             <div class="col-lg-5 col-md-12">
               <div class="p-2 sqLarge bg-white">
                 <div>
@@ -40,91 +37,97 @@
             </div>
             <div class="col-lg-7 col-md-12">
               <div class="d-flex flex-column">
-                <div class="pt-4 border-top">
+                <div class="pt-4">
+                  <h2>{{ product.title }}</h2>
                   <p>{{ product.description }}</p>
                 </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-3 col-md-4 col-sm-12 col-xs-12">
-        <div class="border p-3 bg-white">
-          <p class="fs-3">每{{ product.unit }}</p>
-          <p class="fs-3 fw-bold text-danger" v-if="product.price !== product.origin_price">
-            {{ $num.currency(product.price) }} 元 <i class="bi bi-tag"></i>
-          </p>
-          <p class="fs-3">
-            <del v-if="product.price !== product.origin_price" class="text-secondary fs-6"
-              >售價：{{ $num.currency(product.origin_price) }} 元</del
-            >
-            <span v-else class="fw-bold">{{ $num.currency(product.origin_price) }}</span>
-          </p>
-          <div class="d-grid gap-2 col-12 mx-auto" style="padding: 20px 0">
-            <div class="form-floating">
-              <select
-                v-model="qty"
-                class="form-select"
-                aria-label="Default select example"
-                name=""
-                id="itemQty"
-              >
-                <option v-for="n in 20" :key="n" :value="n">{{ n }}</option>
-              </select>
-              <label for="itemQty">數量</label>
-            </div>
-            <button
-              type="button"
-              class="btn btn-tea-green text-rice-white btn-flex fs-4"
-              @click="addToCart($http, product.id, qty, 'detail')"
-              :disabled="product.id === status.loadingItem"
-            >
-              <div style="width: 23px" v-if="!cartPutIn">
-                <i class="bi bi-cart"></i>
-              </div>
-              <div class="addToCartAnimation" style="width: 23px" v-else>
-                <i class="bi bi-cart-check-fill"></i>
-              </div>
-              <div style="width: 122px">加入購物車</div>
-            </button>
-            <p class="fs-6">下單且付款後最快３天出貨</p>
-            <p class="fs-6">下單後將會寄確認信至您的信箱，可選擇信用卡結帳或是銀行轉帳</p>
-          </div>
-          <div class="text-center">
-            <div class="btn-group w-100 mb-3">
-              <button
-                type="button"
-                class="btn btn-flex border"
-                v-if="favorite.indexOf(product.id) === -1"
-                @click="editFavorite(product.id)"
-              >
-                <div style="width: 16px"><i class="bi bi-heart text-warning"></i></div>
-                <div style="width: 68px">加入追蹤</div>
-              </button>
-              <button
-                type="button"
-                class="btn btn-flex border"
-                v-else
-                @click="editFavorite(product.id)"
-              >
-                <div style="width: 16px" :class="{ heartAnimation: heart }">
-                  <i class="bi bi-heart-fill text-warning"></i>
+                <div class="border p-3 bg-white">
+                  <p>
+                    <span
+                      class="fs-3 fw-bold text-danger"
+                      v-if="product.price !== product.origin_price"
+                      >NT$ {{ $num.currency(product.price) }} 元 </span
+                    ><span class="fs-3 fw-bold text-danger" v-else
+                      >NT$ {{ $num.currency(product.price) }} 元
+                    </span>
+                    / 每{{ product.unit }}
+                  </p>
+                  <p></p>
+                  <p v-if="product.price !== product.origin_price" class="fs-3">
+                    <del v-if="product.price !== product.origin_price" class="text-secondary fs-6"
+                      >售價：{{ $num.currency(product.origin_price) }} 元</del
+                    >
+                    <span v-else class="fw-bold">{{ $num.currency(product.origin_price) }}</span>
+                  </p>
+                  <div class="d-grid gap-2 col-12 mx-auto" style="padding: 20px 0">
+                    <div class="form-floating">
+                      <select
+                        v-model="qty"
+                        class="form-select"
+                        aria-label="Default select example"
+                        name=""
+                        id="itemQty"
+                      >
+                        <option v-for="n in 20" :key="n" :value="n">{{ n }}</option>
+                      </select>
+                      <label for="itemQty">數量</label>
+                    </div>
+                    <button
+                      type="button"
+                      class="btn btn-tea-green text-rice-white btn-flex fs-4"
+                      @click="addToCart($http, product.id, qty, 'detail')"
+                      :disabled="product.id === status.loadingItem"
+                    >
+                      <div style="width: 23px" v-if="!cartPutIn">
+                        <i class="bi bi-cart"></i>
+                      </div>
+                      <div class="addToCartAnimation" style="width: 23px" v-else>
+                        <i class="bi bi-cart-check-fill"></i>
+                      </div>
+                      <div style="width: 122px">加入購物車</div>
+                    </button>
+                    <p class="fs-6">下單且付款後最快３天出貨</p>
+                    <p class="fs-6">下單後將會寄確認信至您的信箱，可選擇信用卡結帳或是銀行轉帳</p>
+                  </div>
+                  <div class="text-center">
+                    <div class="btn-group w-100 mb-3">
+                      <button
+                        type="button"
+                        class="btn btn-flex border"
+                        v-if="favorite.indexOf(product.id) === -1"
+                        @click="editFavorite(product.id)"
+                      >
+                        <div style="width: 16px"><i class="bi bi-heart text-warning"></i></div>
+                        <div style="width: 68px">加入追蹤</div>
+                      </button>
+                      <button
+                        type="button"
+                        class="btn btn-flex border"
+                        v-else
+                        @click="editFavorite(product.id)"
+                      >
+                        <div style="width: 16px" :class="{ heartAnimation: heart }">
+                          <i class="bi bi-heart-fill text-warning"></i>
+                        </div>
+                        <div style="width: 70px">已經追蹤</div>
+                      </button>
+                    </div>
+                    <div class="btn-group w-100">
+                      <button
+                        type="button"
+                        class="btn border-0"
+                        v-if="copySuccess === false"
+                        @click="copyToClipBoard"
+                      >
+                        <i class="bi bi-link-45deg"></i> 分享商品
+                      </button>
+                      <button type="button" class="btn border-0" v-else @click="copyToClipBoard">
+                        <i class="bi bi-check-lg text-success"></i> 分享成功！
+                      </button>
+                    </div>
+                  </div>
                 </div>
-                <div style="width: 70px">已經追蹤</div>
-              </button>
-            </div>
-            <div class="btn-group w-100">
-              <button
-                type="button"
-                class="btn border-0"
-                v-if="copySuccess === false"
-                @click="copyToClipBoard"
-              >
-                <i class="bi bi-link-45deg"></i> 分享商品
-              </button>
-              <button type="button" class="btn border-0" v-else @click="copyToClipBoard">
-                <i class="bi bi-check-lg text-success"></i> 分享成功！
-              </button>
+              </div>
             </div>
           </div>
         </div>
